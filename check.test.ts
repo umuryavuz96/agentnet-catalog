@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { checkServices, hostFits, logoProblems } from "./check.ts";
+import { checkIconFiles, checkServices, hostFits, iconProblems, logoProblems } from "./check.ts";
 import { nameDomain, selfRun, site } from "./find.ts";
 
 const good = () => ({
@@ -168,4 +168,41 @@ test("curated: a pick's line fits two lines of a card", () => {
   const d = curated();
   d.services.picks[0].why = "Agents file, update and close issues where your team already plans.";
   expect(cmsgs(d).join("\n")).toContain("services.picks[0] linear");
+});
+
+const png = (w: number, h: number, extra = 0) => {
+  const b = Buffer.alloc(33 + extra);
+  Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]).copy(b);
+  b.writeUInt32BE(13, 8); b.write("IHDR", 12); b.writeUInt32BE(w, 16); b.writeUInt32BE(h, 20);
+  return b;
+};
+
+test("an icon svg may have colours and gradients, but nothing that can run or load", () => {
+  const ok = '<svg viewBox="0 0 24 24"><defs><linearGradient id="g"><stop stop-color="#f00"/></linearGradient></defs><path fill="url(#g)" d="M0 0h24v24z"/><path fill="#0f0" d="M0 0"/></svg>';
+  expect(iconProblems(Buffer.from(ok), "svg")).toEqual([]);
+  for (const bad of ['<svg><style>path{fill:red}</style></svg>', '<svg><script>x()</script></svg>', '<svg onload="x()"></svg>', '<svg><image href="a.png"/></svg>', '<svg><a href="https://x.example">x</a></svg>', '<svg><path fill="url(https://x.example/a#g)"/></svg>', '<svg><use href="https://x.example/a.svg#x"/></svg>', '<!DOCTYPE svg><svg></svg>', '<svg><path d="data:x"/></svg>', '<html><svg></svg></html>'])
+    expect(iconProblems(Buffer.from(bad), "svg").length).toBeGreaterThan(0);
+  expect(iconProblems(Buffer.from(`<svg viewBox="0 0 2 2">${"<path d=\"M0 0\"/>".repeat(3000)}</svg>`), "svg").join()).toContain("over 32 KB");
+});
+
+test("an icon png is a png by its first bytes, square, 80-256 px and at most 40 KB", () => {
+  expect(iconProblems(png(180, 180), "png")).toEqual([]);
+  expect(iconProblems(Buffer.from("<svg></svg>"), "png").join()).toContain("not a PNG");
+  expect(iconProblems(png(300, 300), "png").join()).toContain("256");
+  expect(iconProblems(png(48, 48), "png").join()).toContain("80");
+  expect(iconProblems(png(200, 100), "png").join()).toContain("square");
+  expect(iconProblems(png(200, 200, 41 * 1024), "png").join()).toContain("40 KB");
+});
+
+test("icon names its file, and every file in icons/ belongs to an entry", () => {
+  const d: any = good();
+  d.servers[0].icon = "gif";
+  expect(msgs(d).join()).toContain("icon must be svg or png");
+  d.servers[0].icon = "svg";
+  expect(msgs(d).join()).toContain("icons/linear.svg is missing");
+  expect(checkIconFiles(d, ["linear.svg", "notion.png", "SOURCES.md"], "| linear | linear.svg | https://linear.app/ |  | 2026-12-12 |").map((p) => p.msg).join())
+    .toContain("icons/notion.png has no entry");
+  expect(checkIconFiles(d, ["linear.svg", "linear.png", "SOURCES.md"], "| linear |").map((p) => p.msg).join()).toContain("icons/linear.png has no entry");
+  expect(checkIconFiles(d, ["linear.svg", "SOURCES.md"], "").map((p) => p.msg).join()).toContain("SOURCES.md has no line for linear");
+  expect(checkIconFiles(d, ["linear.svg", "SOURCES.md"], "| linear | linear.svg | https://linear.app/static/favicon.svg |  | 2026-12-12 |")).toEqual([]);
 });

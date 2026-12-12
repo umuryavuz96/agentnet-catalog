@@ -29,7 +29,8 @@ Only servers with a web address that the maker of the service runs itself. Never
 | `key` | only for `key`: `{ "help": page where you make a key, "header": default "Authorization", "prefix": default "Bearer " }` |
 | `scopes` | only when the service needs them named: `{ "read": [...], "all": [...] }` |
 | `words` | extra search words |
-| `logo` | `true` when `logos/<id>.svg` exists (one colour) |
+| `icon` | `svg` or `png`: `icons/<id>.svg` or `icons/<id>.png` exists, the maker's own mark in its own colours (see below) |
+| `logo` | `true` when `logos/<id>.svg` exists (one colour, from Simple Icons). Kept for agentnet releases that do not read `icon` yet |
 | `color` | brand colour, `#RRGGBB` |
 | `checked` | the last day the live check passed |
 
@@ -57,11 +58,27 @@ A text goes in only when it tells the agent nothing that sends data out, skips a
 
 1. Find a candidate: `bun find.ts` lists servers in the [official MCP registry](https://registry.modelcontextprotocol.io) that are not here yet and look run by their own maker (`bun find.ts --grep calendar`).
 2. Open the maker's page and make sure it names the address. Put that page in `home`.
-3. Add the entry to `services.json`. Write `about` in your own words. Add a logo from [Simple Icons](https://simpleicons.org) as `logos/<id>.svg` when it has one, else set `"logo": false`.
+3. Add the entry to `services.json`. Write `about` in your own words. Add the maker's icon as `icons/<id>.svg` or `icons/<id>.png`, set `icon`, and add its line to `icons/SOURCES.md` (see Icons). Set `"logo": false` unless [Simple Icons](https://simpleicons.org) has the mark.
 4. Run `bun check.ts --live --only <id>`. It must say `PASS`. It sends one `initialize` without a sign-in and reads the sign-in metadata, to check that the server answers as MCP and that `auth` is right. It never signs in, never sends a key and never calls a tool.
 5. Open a pull request. The `check` workflow runs `bun test` and `bun check.ts` on it.
 
 A maker that serves its MCP from a second domain (for example `googleapis.com` for `google.com`) needs a line in `SIBLINGS` in `check.ts`, with a link to the maker's page that shows it.
+
+## Icons: `icons/`
+
+The icon is the maker's own mark, as the maker shows it, in its own colours. Take it from, in this order:
+
+1. the maker's press or brand page;
+2. the SVG on the maker's own site: the mark in the site header, or `favicon.svg`;
+3. the maker's app icon: `apple-touch-icon` or the web manifest, 180 px or more.
+
+Never from a logo collection, a search result, or a drawing of your own. A product with its own logo gets that logo (Google Docs, not the Google G). Use the mark alone, not the mark with the name, square or centred in a square. It must be sharp at 40 px on a double-density screen.
+
+- SVG: at most 32 KB. No `<style>`, script, event attribute, link out of the file, embedded picture or entity. Write class styles on the elements. Gradients inside the file are fine.
+- PNG: a real PNG, square, 80 to 256 px, at most 40 KB, with an empty ground when the maker has one.
+- `icons/SOURCES.md` has one line per icon: the id, the file, the address it came from, how it was changed, and the day.
+
+A service whose maker has no usable mark keeps no `icon` and gets a line under "Without an icon" in `icons/SOURCES.md` with the reason. agentnet then shows the first letter.
 
 ## Add an identity
 
@@ -88,11 +105,11 @@ Open an issue in this repository with the `id` and the reason. A maker can ask t
 
 ```
 bun test                        # unit tests of the checks
-bun check.ts                    # form of every file, ids, https, domains, logos, hashes, curated.json
+bun check.ts                    # form of every file, ids, https, domains, logos, icons, hashes, curated.json
 bun check.ts --live             # also one unsigned initialize per server, one request at a time per host
 bun check.ts --live --write     # also sets checked to today on every server that passed
 ```
 
 ## Licence
 
-MIT for the code and the data we wrote; see `LICENSE`. Logos are the marks of their owners (`logos/README.md`). Identity texts are under their authors' licences (`LICENSES/`).
+MIT for the code and the data we wrote; see `LICENSE`. Logos and icons are the marks of their owners (`logos/README.md`, `icons/SOURCES.md`). Identity texts are under their authors' licences (`LICENSES/`).

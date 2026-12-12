@@ -5,27 +5,27 @@
     "picks": [
       {
         "id": "notion",
-        "why": "Your notes and docs become pages that agents can read and write."
+        "why": "Your notes and docs, as pages agents read and write."
       },
       {
         "id": "linear",
-        "why": "Agents file, update and close issues where your team already plans."
+        "why": "Agents file and close issues where your team plans."
       },
       {
         "id": "figma",
-        "why": "Agents read the real frames and styles, not a picture of them."
+        "why": "Agents read the real frames and styles, not a picture."
       },
       {
         "id": "deepwiki",
-        "why": "Nothing to sign in to: ask about any public GitHub repository."
+        "why": "No sign-in: ask about any public GitHub repository."
       },
       {
         "id": "sentry",
-        "why": "Agents see the error, the stack and the release that caused it."
+        "why": "Agents see the error, the stack and the release."
       },
       {
         "id": "stripe",
-        "why": "Payments, customers and invoices without opening the dashboard."
+        "why": "Payments, customers and invoices, no dashboard."
       }
     ],
     "uses": [
@@ -416,7 +416,7 @@
     "picks": [
       {
         "id": "code-reviewer",
-        "why": "Reads a diff for real bugs and holes, and skips the noise."
+        "why": "Reads a diff for real bugs and skips the noise."
       },
       {
         "id": "debugger",
@@ -424,7 +424,7 @@
       },
       {
         "id": "technical-writer",
-        "why": "Turns what your code does into docs that people can follow."
+        "why": "Turns what your code does into docs people follow."
       },
       {
         "id": "product-manager",
@@ -432,7 +432,7 @@
       },
       {
         "id": "ui-designer",
-        "why": "Gives your screens a clear layout and a system to reuse."
+        "why": "A clear layout for your screens, and a system to reuse."
       },
       {
         "id": "security-auditor",

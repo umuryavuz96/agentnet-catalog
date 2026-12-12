@@ -122,7 +122,7 @@ test("curated: every id must exist in its own list", () => {
   expect(m).toContain("identities.goesWith.debugger: unknown identity linear");
 });
 
-test("curated: plain words of at most 90 characters, no claims we did not measure", () => {
+test("curated: plain words of at most 90 characters (a why 56), no claims we did not measure", () => {
   const d = curated();
   d.services.picks[0].why = "x".repeat(91);
   d.services.uses[0].about = "See https://example.com for more";
@@ -130,7 +130,7 @@ test("curated: plain words of at most 90 characters, no claims we did not measur
   d.services.sets[0].label = "Used by 10,000 teams";
   d.identities.picks[0].why = "<b>bold</b>";
   const m = cmsgs(d).join("\n");
-  expect(m).toContain("services.picks[0] linear: why must be one line of 1-90 characters");
+  expect(m).toContain("services.picks[0] linear: why must be one line of 1-56 characters");
   expect(m).toContain("services.uses[0] track-work: about must be plain words");
   expect(m).toContain("services.sets[0] product: about must not claim a measure");
   expect(m).toContain("services.sets[0] product: label must not claim a measure");
@@ -162,4 +162,10 @@ test("a category icon is an icon name, and may be left out", () => {
   expect(msgs(d)).toEqual([]);
   d.categories[0].icon = "<svg>";
   expect(msgs(d).join()).toContain("icon of dev must be an icon name");
+});
+
+test("curated: a pick's line fits two lines of a card", () => {
+  const d = curated();
+  d.services.picks[0].why = "Agents file, update and close issues where your team already plans.";
+  expect(cmsgs(d).join("\n")).toContain("services.picks[0] linear");
 });

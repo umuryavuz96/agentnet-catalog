@@ -78,7 +78,7 @@ What agentnet shows a person who does not know what to search: hand-picked entri
 | `sets` | at most 24 of `{ "id", "label", "about", "items" }`: 2-8 entries that work well together, added one after the other |
 | `goesWith` | `{ "<id>": ["<id>", ...] }`: 1-8 entries that go well with one entry |
 
-Every id in a part exists in the list of that kind. `label` is at most 40 characters, `why` and `about` at most 90: one line of our own plain words, no address, no markup, and no number or "popular" that nobody measured. `bun check.ts` checks all of it. agentnet drops a bad part and keeps the rest; without the file it shows categories and the whole list.
+Every id in a part exists in the list of that kind. `label` is at most 40 characters, `why` at most 56 (two lines of a card), `about` at most 90: one line of our own plain words, no address, no markup, and no number or "popular" that nobody measured. `bun check.ts` checks all of it. agentnet drops a bad part and keeps the rest; without the file it shows categories and the whole list.
 
 ## Ask for a removal
 

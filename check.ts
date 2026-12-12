@@ -196,6 +196,9 @@ function wordsProblem(v: unknown, max: number): string | null {
 }
 
 /** curated.json: every id exists in services.json or identities.json, our own plain words of at most 90 characters. */
+/** A pick's line fits two lines of a card in the window (measured at 1040 px: 62 characters fit, 63 did not always). */
+export const WHY_MAX = 56;
+
 export function checkCurated(doc: any, known: Record<CuratedKind, Set<string>>): Problem[] {
   const p: Problem[] = [];
   const add = (where: string, msg: string) => p.push({ where, msg });
@@ -217,7 +220,7 @@ export function checkCurated(doc: any, known: Record<CuratedKind, Set<string>>):
           if (!has.has(x?.id)) return add(w, `unknown ${one} ${x?.id}`);
           if (seen.has(x.id)) add(`${w} ${x.id}`, "duplicate id");
           seen.add(x.id);
-          words(`${w} ${x.id}`, "why", x?.why, 90);
+          words(`${w} ${x.id}`, "why", x?.why, WHY_MAX);
         });
       }
     }

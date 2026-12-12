@@ -37,7 +37,7 @@ An SVG that cannot pass the check (an embedded picture, or styles that cannot mo
 | circleci | circleci.png | https://d2qm0z2kzhiwa.cloudfront.net/assets/android-chrome-512x512-b0a3962c7ec90ae60cb31f99a3fc37b5.png |  | 2026-12-12 |
 | clerk | clerk.svg | https://clerk.com/ | header logo, the mark part | 2026-12-12 |
 | clickhouse | clickhouse.svg | https://clickhouse.com/icon0.svg?icon0.14ll1zwu0qk95.svg |  | 2026-12-12 |
-| clickup | clickup.png | https://developer.clickup.com/icon-512.png?v=f2324af7bbe0 |  | 2026-12-12 |
+| clickup | clickup.png | https://clickup.com/favicons/apple-touch-icon.png |  | 2026-12-12 |
 | close | close.png | https://close.com/apple-touch-icon.png |  | 2026-12-12 |
 | cloudflare | cloudflare.png | https://developers.cloudflare.com/favicon.png |  | 2026-12-12 |
 | cloudflare-browser | cloudflare-browser.png | https://developers.cloudflare.com/favicon.png |  | 2026-12-12 |
@@ -109,7 +109,7 @@ An SVG that cannot pass the check (an embedded picture, or styles that cannot mo
 | postman | postman.png | https://www.postman.com/_mk-www-next/icons/android-chrome-512x512.png |  | 2026-12-12 |
 | prisma | prisma.svg | https://www.prisma.io/icon.svg?icon.33jj2rcm8g1fz.svg |  | 2026-12-12 |
 | productboard | productboard.svg | https://www.productboard.com/favicon.svg |  | 2026-12-12 |
-| raindrop | raindrop.png | https://help.raindrop.io/mintlify-assets/_mintlify/favicons/raindropio-0c6b7ca1/yxovPoMB9a5IxxS0/_generated/favicon/android-chrome-192x192.png |  | 2026-12-12 |
+| raindrop | raindrop.png | https://raindrop.io/_next/static/media/icon_128.6bddf89e.png |  | 2026-12-12 |
 | render | render.svg | https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=5e88ff0457ae |  | 2026-12-12 |
 | replicate | replicate.png | https://replicate.com/_content/favicon.png |  | 2026-12-12 |
 | resend | resend.png | https://resend.com/static/favicons/favicon-marketing@180x180.png?v=1 |  | 2026-12-12 |

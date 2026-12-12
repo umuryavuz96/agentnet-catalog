@@ -13,6 +13,8 @@ const ROOT = import.meta.dir;
 const ID = /^[a-z0-9][a-z0-9-]{0,27}$/;
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const COLOR = /^#[0-9A-Fa-f]{6}$/;
+/** A Lucide icon name (lucide.dev); a reader that does not know it draws its own. */
+const ICON = /^[a-z0-9]+(?:-[a-z0-9]+){0,3}$/;
 const AUTH = ["oauth", "oauth-client", "key", "none"] as const;
 const UA = "agentnet-catalog-check/1 (+https://github.com/umuryavuz96/agentnet-catalog)";
 const PROTOCOL = "2025-06-18";
@@ -83,6 +85,7 @@ export function checkServices(doc: any, root = ROOT): Problem[] {
   const cats = new Set<string>();
   for (const c of doc?.categories ?? []) {
     if (!ID.test(c?.id ?? "") || typeof c?.label !== "string" || !c.label) add("categories", `bad category ${JSON.stringify(c)}`);
+    if (c?.icon !== undefined && !ICON.test(c.icon)) add("categories", `icon of ${c?.id} must be an icon name like credit-card`);
     if (cats.has(c?.id)) add("categories", `duplicate category ${c.id}`);
     cats.add(c?.id);
   }
@@ -147,6 +150,7 @@ export function checkIdentities(doc: any, root = ROOT): Problem[] {
   const cats = new Set<string>();
   for (const c of doc?.categories ?? []) {
     if (!ID.test(c?.id ?? "") || typeof c?.label !== "string" || !c.label) add("categories", `bad category ${JSON.stringify(c)}`);
+    if (c?.icon !== undefined && !ICON.test(c.icon)) add("categories", `icon of ${c?.id} must be an icon name like credit-card`);
     cats.add(c?.id);
   }
   if (!Array.isArray(doc?.identities)) {

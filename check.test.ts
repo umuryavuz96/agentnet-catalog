@@ -155,3 +155,11 @@ test("curated: a kind may be left out", () => {
   delete d.identities;
   expect(cmsgs(d)).toEqual([]);
 });
+
+test("a category icon is an icon name, and may be left out", () => {
+  const d: any = good();
+  d.categories[0].icon = "credit-card";
+  expect(msgs(d)).toEqual([]);
+  d.categories[0].icon = "<svg>";
+  expect(msgs(d).join()).toContain("icon of dev must be an icon name");
+});

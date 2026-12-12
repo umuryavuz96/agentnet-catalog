@@ -20,6 +20,7 @@ Only servers with a web address that the maker of the service runs itself. Never
 | `label` | name, 1-40 characters |
 | `about` | one plain line, at most 90 characters, in our own words |
 | `category` | an `id` from `categories` |
+| `categories` | `{ "id", "label", "icon" }` at the top of the file: `icon` is a [Lucide](https://lucide.dev/icons) name, optional; a reader that does not know it draws its own |
 | `maker` | the domain of the company that runs the server |
 | `home` | a page of the maker that names the address |
 | `url` | the MCP address: https, streamable HTTP |

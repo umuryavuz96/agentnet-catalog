@@ -100,6 +100,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#EA4335",
       "checked": "2026-12-12"
     },
@@ -119,6 +120,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#4285F4",
       "checked": "2026-12-12"
     },
@@ -137,6 +139,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#2684FC",
       "checked": "2026-12-12"
     },
@@ -156,6 +159,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#4285F4",
       "checked": "2026-12-12"
     },
@@ -175,6 +179,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#4285F4",
       "checked": "2026-12-12"
     },
@@ -194,6 +199,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#34A853",
       "checked": "2026-12-12"
     },
@@ -212,6 +218,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#FBBC04",
       "checked": "2026-12-12"
     },
@@ -230,6 +237,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#34A853",
       "checked": "2026-12-12"
     },
@@ -250,6 +258,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#4285F4",
       "checked": "2026-12-12"
     },
@@ -269,6 +278,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#669DF6",
       "checked": "2026-12-12"
     },
@@ -288,6 +298,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#4285F4",
       "checked": "2026-12-12"
     },
@@ -307,6 +318,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#DD2C00",
       "checked": "2026-12-12"
     },
@@ -327,6 +339,7 @@
         "google"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#4285F4",
       "checked": "2026-12-12"
     },
@@ -346,6 +359,7 @@
         "atlassian"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#0052CC",
       "checked": "2026-12-12"
     },
@@ -364,6 +378,7 @@
         "roadmap"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#5E6AD2",
       "checked": "2026-12-12"
     },
@@ -382,6 +397,7 @@
         "projects"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#F06A6A",
       "checked": "2026-12-12"
     },
@@ -399,6 +415,7 @@
         "projects"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -415,6 +432,7 @@
         "projects"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#7B68EE",
       "checked": "2026-12-12"
     },
@@ -432,6 +450,7 @@
         "reminders"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#E44332",
       "checked": "2026-12-12"
     },
@@ -449,6 +468,7 @@
         "reminders"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -466,6 +486,7 @@
         "calendar"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#AF38F9",
       "checked": "2026-12-12"
     },
@@ -483,6 +504,7 @@
         "team"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#1D2D35",
       "checked": "2026-12-12"
     },
@@ -500,6 +522,7 @@
         "spreadsheet"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#18BFFF",
       "checked": "2026-12-12"
     },
@@ -517,6 +540,7 @@
         "feedback"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -534,6 +558,7 @@
         "notes"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -550,6 +575,7 @@
         "notes"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#00A82D",
       "checked": "2026-12-12"
     },
@@ -567,6 +593,7 @@
         "links"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -583,6 +610,7 @@
         "notes"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -599,6 +627,7 @@
         "transcripts"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -616,6 +645,7 @@
         "team"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -632,6 +662,7 @@
         "storage"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#0061FF",
       "checked": "2026-12-12"
     },
@@ -650,6 +681,7 @@
         "storage"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#0061D5",
       "checked": "2026-12-12"
     },
@@ -667,6 +699,7 @@
         "meetings"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#006BFF",
       "checked": "2026-12-12"
     },
@@ -684,6 +717,7 @@
         "meetings"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#292929",
       "checked": "2026-12-12"
     },
@@ -702,6 +736,7 @@
         "prototype"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#F24E1E",
       "checked": "2026-12-12"
     },
@@ -719,6 +754,7 @@
         "diagrams"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#050038",
       "checked": "2026-12-12"
     },
@@ -736,6 +772,7 @@
         "cms"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#146EF5",
       "checked": "2026-12-12"
     },
@@ -753,6 +790,7 @@
         "store"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#0C6EFC",
       "checked": "2026-12-12"
     },
@@ -772,6 +810,7 @@
         "pull requests"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#181717",
       "checked": "2026-12-12"
     },
@@ -790,6 +829,7 @@
         "monitoring"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#362D59",
       "checked": "2026-12-12"
     },
@@ -807,6 +847,7 @@
         "builds"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#343434",
       "checked": "2026-12-12"
     },
@@ -824,6 +865,7 @@
         "testing"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#FF6C37",
       "checked": "2026-12-12"
     },
@@ -841,6 +883,7 @@
         "rollout"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -857,6 +900,7 @@
         "qa"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -873,6 +917,7 @@
         "libraries"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -890,6 +935,7 @@
         "github"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -907,6 +953,7 @@
         "dotnet"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -923,6 +970,7 @@
         "writing"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#18E299",
       "checked": "2026-12-12"
     },
@@ -941,6 +989,7 @@
         "docs"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#6C47FF",
       "checked": "2026-12-12"
     },
@@ -958,6 +1007,7 @@
         "sso"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -974,6 +1024,7 @@
         "on-call"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#06AC38",
       "checked": "2026-12-12"
     },
@@ -991,6 +1042,7 @@
         "logs"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#632CA6",
       "checked": "2026-12-12"
     },
@@ -1008,6 +1060,7 @@
         "apm"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#1CE783",
       "checked": "2026-12-12"
     },
@@ -1025,6 +1078,7 @@
         "traces"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1041,6 +1095,7 @@
         "observability"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1057,6 +1112,7 @@
         "deploy"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1074,6 +1130,7 @@
         "deploy"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1092,6 +1149,7 @@
         "backend"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#3FCF8E",
       "checked": "2026-12-12"
     },
@@ -1109,6 +1167,7 @@
         "database"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#34D59A",
       "checked": "2026-12-12"
     },
@@ -1127,6 +1186,7 @@
         "workers"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#F38020",
       "checked": "2026-12-12"
     },
@@ -1144,6 +1204,7 @@
         "workers"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#F38020",
       "checked": "2026-12-12"
     },
@@ -1162,6 +1223,7 @@
         "screenshot"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#F38020",
       "checked": "2026-12-12"
     },
@@ -1179,6 +1241,7 @@
         "hosting"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#0080FF",
       "checked": "2026-12-12"
     },
@@ -1196,6 +1259,7 @@
         "deploy"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#24175B",
       "checked": "2026-12-12"
     },
@@ -1216,6 +1280,7 @@
         "deploy"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1234,6 +1299,7 @@
         "orm"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#2D3748",
       "checked": "2026-12-12"
     },
@@ -1251,6 +1317,7 @@
         "content"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1267,6 +1334,7 @@
         "builder"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1283,6 +1351,7 @@
         "events"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1300,6 +1369,7 @@
         "events"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1316,6 +1386,7 @@
         "events"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#7856FF",
       "checked": "2026-12-12"
     },
@@ -1334,6 +1405,7 @@
         "warehouse"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1350,6 +1422,7 @@
         "warehouse"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#FFCC01",
       "checked": "2026-12-12"
     },
@@ -1367,6 +1440,7 @@
         "sql"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1400,6 +1474,7 @@
         "blockchain"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1416,6 +1491,7 @@
         "invoices"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#635BFF",
       "checked": "2026-12-12"
     },
@@ -1433,6 +1509,7 @@
         "invoices"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#002991",
       "checked": "2026-12-12"
     },
@@ -1450,6 +1527,7 @@
         "store"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#3E4348",
       "checked": "2026-12-12"
     },
@@ -1467,6 +1545,7 @@
         "fintech"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1483,6 +1562,7 @@
         "saas"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#FDDD35",
       "checked": "2026-12-12"
     },
@@ -1500,6 +1580,7 @@
         "labels"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1517,6 +1598,7 @@
         "sales"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#FF7A59",
       "checked": "2026-12-12"
     },
@@ -1534,6 +1616,7 @@
         "sales"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1550,6 +1633,7 @@
         "sales"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1566,6 +1650,7 @@
         "helpdesk"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#6AFDEF",
       "checked": "2026-12-12"
     },
@@ -1583,6 +1668,7 @@
         "posts"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#231F20",
       "checked": "2026-12-12"
     },
@@ -1600,6 +1686,7 @@
         "qr"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#EE6123",
       "checked": "2026-12-12"
     },
@@ -1617,6 +1704,7 @@
         "surveys"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#262627",
       "checked": "2026-12-12"
     },
@@ -1634,6 +1722,7 @@
         "surveys"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1651,6 +1740,7 @@
         "email"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1667,6 +1757,7 @@
         "sending"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1684,6 +1775,7 @@
         "booking"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1700,6 +1792,7 @@
         "booking"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#E32851",
       "checked": "2026-12-12"
     },
@@ -1717,6 +1810,7 @@
         "tours"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1734,6 +1828,7 @@
         "directions"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1752,6 +1847,7 @@
         "heating"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1769,6 +1865,7 @@
         "tts"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -1786,6 +1883,7 @@
         "images"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1802,6 +1900,7 @@
         "avatars"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -1818,6 +1917,7 @@
         "editing"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1834,6 +1934,7 @@
         "streaming"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1851,6 +1952,7 @@
         "assets"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#3448C5",
       "checked": "2026-12-12"
     },
@@ -1868,6 +1970,7 @@
         "web"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1885,6 +1988,7 @@
         "crawl"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1902,6 +2006,7 @@
         "news"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1918,6 +2023,7 @@
         "web"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1934,6 +2040,7 @@
         "crawl"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1950,6 +2057,7 @@
         "scrape"
       ],
       "logo": false,
+      "icon": "svg",
       "checked": "2026-12-12"
     },
     {
@@ -1967,6 +2075,7 @@
         "ml"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#FFD21E",
       "checked": "2026-12-12"
     },
@@ -1985,6 +2094,7 @@
         "models"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -2001,6 +2111,7 @@
         "images"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#000000",
       "checked": "2026-12-12"
     },
@@ -2018,6 +2129,7 @@
         "speech"
       ],
       "logo": false,
+      "icon": "png",
       "checked": "2026-12-12"
     },
     {
@@ -2034,6 +2146,7 @@
         "workflows"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#FF4F00",
       "checked": "2026-12-12"
     },
@@ -2051,6 +2164,7 @@
         "workflows"
       ],
       "logo": true,
+      "icon": "png",
       "color": "#6D00CC",
       "checked": "2026-12-12"
     },
@@ -2068,6 +2182,7 @@
         "smart home"
       ],
       "logo": true,
+      "icon": "svg",
       "color": "#000000",
       "checked": "2026-12-12"
     }

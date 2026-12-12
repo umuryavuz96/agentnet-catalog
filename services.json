@@ -1,0 +1,2075 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "categories": [
+    {
+      "id": "mail",
+      "label": "Mail and calendar"
+    },
+    {
+      "id": "files",
+      "label": "Files and documents"
+    },
+    {
+      "id": "notes",
+      "label": "Notes and knowledge"
+    },
+    {
+      "id": "tasks",
+      "label": "Tasks and projects"
+    },
+    {
+      "id": "chat",
+      "label": "Chat and meetings"
+    },
+    {
+      "id": "design",
+      "label": "Design and sites"
+    },
+    {
+      "id": "dev",
+      "label": "Development"
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud and hosting"
+    },
+    {
+      "id": "data",
+      "label": "Data and analytics"
+    },
+    {
+      "id": "payments",
+      "label": "Payments and finance"
+    },
+    {
+      "id": "shop",
+      "label": "Shops and shipping"
+    },
+    {
+      "id": "crm",
+      "label": "Sales and CRM"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing and forms"
+    },
+    {
+      "id": "support",
+      "label": "Customer support"
+    },
+    {
+      "id": "travel",
+      "label": "Travel and maps"
+    },
+    {
+      "id": "home",
+      "label": "Home"
+    },
+    {
+      "id": "media",
+      "label": "Media"
+    },
+    {
+      "id": "search",
+      "label": "Search and web"
+    },
+    {
+      "id": "ai",
+      "label": "AI models"
+    },
+    {
+      "id": "automation",
+      "label": "Automation"
+    }
+  ],
+  "servers": [
+    {
+      "id": "gmail",
+      "label": "Gmail",
+      "about": "Search, read and draft mail in a Gmail account",
+      "category": "mail",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://gmailmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "email",
+        "inbox",
+        "google"
+      ],
+      "logo": true,
+      "color": "#EA4335",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-calendar",
+      "label": "Google Calendar",
+      "about": "Events, free time and invites in Google Calendar",
+      "category": "mail",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://calendarmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "calendar",
+        "meetings",
+        "google"
+      ],
+      "logo": true,
+      "color": "#4285F4",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-tasks",
+      "label": "Google Tasks",
+      "about": "To-do lists and tasks in Google Tasks",
+      "category": "tasks",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://tasksmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "todo",
+        "google"
+      ],
+      "logo": true,
+      "color": "#2684FC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-drive",
+      "label": "Google Drive",
+      "about": "Find, read and organise files in Google Drive",
+      "category": "files",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://drivemcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "files",
+        "storage",
+        "google"
+      ],
+      "logo": true,
+      "color": "#4285F4",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-docs",
+      "label": "Google Docs",
+      "about": "Read and write documents in Google Docs",
+      "category": "files",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://docsmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "documents",
+        "writing",
+        "google"
+      ],
+      "logo": true,
+      "color": "#4285F4",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-sheets",
+      "label": "Google Sheets",
+      "about": "Read and change spreadsheets in Google Sheets",
+      "category": "files",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://sheetsmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "spreadsheet",
+        "tables",
+        "google"
+      ],
+      "logo": true,
+      "color": "#34A853",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-slides",
+      "label": "Google Slides",
+      "about": "Build and change slide decks in Google Slides",
+      "category": "files",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://slidesmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "presentations",
+        "google"
+      ],
+      "logo": true,
+      "color": "#FBBC04",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-chat",
+      "label": "Google Chat",
+      "about": "Spaces and messages in Google Chat",
+      "category": "chat",
+      "maker": "google.com",
+      "home": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "url": "https://chatmcp.googleapis.com/mcp/v1",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "messages",
+        "google"
+      ],
+      "logo": true,
+      "color": "#34A853",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-maps",
+      "label": "Google Maps",
+      "about": "Places, routes and map facts from Google Maps",
+      "category": "travel",
+      "maker": "google.com",
+      "home": "https://developers.google.com/maps/ai/maps-experience-agent-tools",
+      "url": "https://mapstools.googleapis.com/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "maps",
+        "places",
+        "directions",
+        "google"
+      ],
+      "logo": true,
+      "color": "#4285F4",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "bigquery",
+      "label": "BigQuery",
+      "about": "Query and explore data sets in Google BigQuery",
+      "category": "data",
+      "maker": "google.com",
+      "home": "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp",
+      "url": "https://bigquery.googleapis.com/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "sql",
+        "warehouse",
+        "google"
+      ],
+      "logo": true,
+      "color": "#669DF6",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-cloud-run",
+      "label": "Google Cloud Run",
+      "about": "Deploy and watch services on Google Cloud Run",
+      "category": "cloud",
+      "maker": "google.com",
+      "home": "https://docs.cloud.google.com/run/docs/use-cloud-run-mcp",
+      "url": "https://run.googleapis.com/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "deploy",
+        "containers",
+        "google"
+      ],
+      "logo": true,
+      "color": "#4285F4",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "firestore",
+      "label": "Firestore",
+      "about": "Read and write documents in a Firestore database",
+      "category": "cloud",
+      "maker": "google.com",
+      "home": "https://docs.cloud.google.com/firestore/native/docs/use-firestore-mcp",
+      "url": "https://firestore.googleapis.com/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "database",
+        "firebase",
+        "google"
+      ],
+      "logo": true,
+      "color": "#DD2C00",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "google-dev-docs",
+      "label": "Google developer docs",
+      "about": "Search Google's developer documentation",
+      "category": "dev",
+      "maker": "google.com",
+      "home": "https://developers.google.com/knowledge/mcp",
+      "url": "https://developerknowledge.googleapis.com/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://console.cloud.google.com/apis/credentials",
+      "words": [
+        "docs",
+        "android",
+        "firebase",
+        "google"
+      ],
+      "logo": true,
+      "color": "#4285F4",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "jira",
+      "label": "Jira and Confluence",
+      "about": "Issues in Jira and pages in Confluence",
+      "category": "tasks",
+      "maker": "atlassian.com",
+      "home": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+      "url": "https://mcp.atlassian.com/v2/mcp",
+      "auth": "oauth",
+      "words": [
+        "tickets",
+        "bugs",
+        "wiki",
+        "atlassian"
+      ],
+      "logo": true,
+      "color": "#0052CC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "linear",
+      "label": "Linear",
+      "about": "Issues, projects and cycles in Linear",
+      "category": "tasks",
+      "maker": "linear.app",
+      "home": "https://linear.app/docs/mcp",
+      "url": "https://mcp.linear.app/mcp",
+      "auth": "oauth",
+      "words": [
+        "tickets",
+        "bugs",
+        "roadmap"
+      ],
+      "logo": true,
+      "color": "#5E6AD2",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "asana",
+      "label": "Asana",
+      "about": "Tasks, projects and goals in Asana",
+      "category": "tasks",
+      "maker": "asana.com",
+      "home": "https://developers.asana.com/docs/using-asanas-mcp-server",
+      "url": "https://mcp.asana.com/v2/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://app.asana.com/0/my-apps",
+      "words": [
+        "todo",
+        "projects"
+      ],
+      "logo": true,
+      "color": "#F06A6A",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "monday",
+      "label": "monday.com",
+      "about": "Boards, items and updates in monday.com",
+      "category": "tasks",
+      "maker": "monday.com",
+      "home": "https://docs.monday.com/mcp",
+      "url": "https://mcp.monday.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "boards",
+        "projects"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "clickup",
+      "label": "ClickUp",
+      "about": "Tasks, docs and spaces in ClickUp",
+      "category": "tasks",
+      "maker": "clickup.com",
+      "home": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+      "url": "https://mcp.clickup.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "todo",
+        "projects"
+      ],
+      "logo": true,
+      "color": "#7B68EE",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "todoist",
+      "label": "Todoist",
+      "about": "Personal and team to-do lists in Todoist",
+      "category": "tasks",
+      "maker": "todoist.com",
+      "home": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+      "url": "https://ai.todoist.net/mcp",
+      "auth": "oauth",
+      "words": [
+        "todo",
+        "reminders"
+      ],
+      "logo": true,
+      "color": "#E44332",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "anydo",
+      "label": "Any.do",
+      "about": "Tasks, lists and reminders in Any.do",
+      "category": "tasks",
+      "maker": "any.do",
+      "home": "https://www.any.do/developers",
+      "url": "https://mcp.any.do/mcp",
+      "auth": "oauth",
+      "words": [
+        "todo",
+        "reminders"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "akiflow",
+      "label": "Akiflow",
+      "about": "Tasks and time blocks in Akiflow",
+      "category": "tasks",
+      "maker": "akiflow.com",
+      "home": "https://akiflow.com/mcp",
+      "url": "https://mcp.akiflow.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "todo",
+        "planner",
+        "calendar"
+      ],
+      "logo": true,
+      "color": "#AF38F9",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "basecamp",
+      "label": "Basecamp",
+      "about": "Projects, to-dos and message boards in Basecamp",
+      "category": "tasks",
+      "maker": "basecamp.com",
+      "home": "https://basecamp.com/ai",
+      "url": "https://mcp.basecamp.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "projects",
+        "team"
+      ],
+      "logo": true,
+      "color": "#1D2D35",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "airtable",
+      "label": "Airtable",
+      "about": "Bases, tables and records in Airtable",
+      "category": "data",
+      "maker": "airtable.com",
+      "home": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+      "url": "https://mcp.airtable.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "database",
+        "spreadsheet"
+      ],
+      "logo": true,
+      "color": "#18BFFF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "productboard",
+      "label": "Productboard",
+      "about": "Product ideas, features and feedback in Productboard",
+      "category": "tasks",
+      "maker": "productboard.com",
+      "home": "https://developer.productboard.com/reference/mcp-server",
+      "url": "https://mcp.productboard.com",
+      "auth": "oauth",
+      "words": [
+        "roadmap",
+        "feedback"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "notion",
+      "label": "Notion",
+      "about": "Pages, databases and comments in Notion",
+      "category": "notes",
+      "maker": "notion.com",
+      "home": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "url": "https://mcp.notion.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "wiki",
+        "docs",
+        "notes"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "evernote",
+      "label": "Evernote",
+      "about": "Notes and notebooks in Evernote",
+      "category": "notes",
+      "maker": "evernote.com",
+      "home": "https://dev.evernote.com/mcp",
+      "url": "https://mcp.evernote.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "notes"
+      ],
+      "logo": true,
+      "color": "#00A82D",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "raindrop",
+      "label": "Raindrop.io",
+      "about": "Saved links and collections in Raindrop.io",
+      "category": "notes",
+      "maker": "raindrop.io",
+      "home": "https://help.raindrop.io/integrations/mcp",
+      "url": "https://api.raindrop.io/rest/v2/ai/mcp",
+      "auth": "oauth",
+      "words": [
+        "bookmarks",
+        "links"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "granola",
+      "label": "Granola",
+      "about": "Meeting notes and transcripts from Granola",
+      "category": "chat",
+      "maker": "granola.ai",
+      "home": "https://www.granola.ai/mcp",
+      "url": "https://mcp.granola.ai/mcp",
+      "auth": "oauth",
+      "words": [
+        "meetings",
+        "notes"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "fireflies",
+      "label": "Fireflies.ai",
+      "about": "Meeting recordings, transcripts and summaries",
+      "category": "chat",
+      "maker": "fireflies.ai",
+      "home": "https://docs.fireflies.ai/mcp-tools/overview",
+      "url": "https://api.fireflies.ai/mcp",
+      "auth": "oauth",
+      "words": [
+        "meetings",
+        "transcripts"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "slack",
+      "label": "Slack",
+      "about": "Channels, messages and people in Slack",
+      "category": "chat",
+      "maker": "slack.com",
+      "home": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "url": "https://mcp.slack.com/mcp",
+      "auth": "oauth-client",
+      "clientHelp": "https://api.slack.com/apps",
+      "words": [
+        "messages",
+        "team"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "dropbox",
+      "label": "Dropbox",
+      "about": "Find and read files in Dropbox",
+      "category": "files",
+      "maker": "dropbox.com",
+      "home": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "url": "https://mcp.dropbox.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "files",
+        "storage"
+      ],
+      "logo": true,
+      "color": "#0061FF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "box",
+      "label": "Box",
+      "about": "Files, folders and search in Box",
+      "category": "files",
+      "maker": "box.com",
+      "home": "https://developer.box.com/guides/box-mcp/setup",
+      "url": "https://mcp.box.com",
+      "auth": "oauth-client",
+      "clientHelp": "https://app.box.com/developers/console",
+      "words": [
+        "files",
+        "storage"
+      ],
+      "logo": true,
+      "color": "#0061D5",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "calendly",
+      "label": "Calendly",
+      "about": "Event types, bookings and availability in Calendly",
+      "category": "mail",
+      "maker": "calendly.com",
+      "home": "https://developer.calendly.com/docs/mcp",
+      "url": "https://mcp.calendly.com",
+      "auth": "oauth",
+      "words": [
+        "scheduling",
+        "meetings"
+      ],
+      "logo": true,
+      "color": "#006BFF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cal-com",
+      "label": "Cal.com",
+      "about": "Bookings, event types and availability in Cal.com",
+      "category": "mail",
+      "maker": "cal.com",
+      "home": "https://www.cal.com/mcp",
+      "url": "https://mcp.cal.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "scheduling",
+        "meetings"
+      ],
+      "logo": true,
+      "color": "#292929",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "figma",
+      "label": "Figma",
+      "about": "Frames, components and styles from Figma files",
+      "category": "design",
+      "maker": "figma.com",
+      "home": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+      "url": "https://mcp.figma.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "design",
+        "ui",
+        "prototype"
+      ],
+      "logo": true,
+      "color": "#F24E1E",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "miro",
+      "label": "Miro",
+      "about": "Boards, sticky notes and diagrams in Miro",
+      "category": "design",
+      "maker": "miro.com",
+      "home": "https://developers.miro.com/docs/connecting-to-miro-mcp",
+      "url": "https://mcp.miro.com/",
+      "auth": "oauth",
+      "words": [
+        "whiteboard",
+        "diagrams"
+      ],
+      "logo": true,
+      "color": "#050038",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "webflow",
+      "label": "Webflow",
+      "about": "Sites, pages and CMS items in Webflow",
+      "category": "design",
+      "maker": "webflow.com",
+      "home": "https://developers.webflow.com/mcp/reference/getting-started",
+      "url": "https://mcp.webflow.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "website",
+        "cms"
+      ],
+      "logo": true,
+      "color": "#146EF5",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "wix",
+      "label": "Wix",
+      "about": "Sites, stores and bookings built on Wix",
+      "category": "design",
+      "maker": "wix.com",
+      "home": "https://www.wix.com/mcp",
+      "url": "https://mcp.wix.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "website",
+        "store"
+      ],
+      "logo": true,
+      "color": "#0C6EFC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "about": "Repositories, issues and pull requests on GitHub",
+      "category": "dev",
+      "maker": "github.com",
+      "home": "https://www.github.com/mcp",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "auth": "oauth-client",
+      "clientHelp": "https://github.com/settings/developers",
+      "words": [
+        "code",
+        "git",
+        "pull requests"
+      ],
+      "logo": true,
+      "color": "#181717",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sentry",
+      "label": "Sentry",
+      "about": "Errors, issues and releases in Sentry",
+      "category": "dev",
+      "maker": "sentry.io",
+      "home": "https://docs.sentry.io/product/sentry-mcp/",
+      "url": "https://mcp.sentry.dev/mcp",
+      "auth": "oauth",
+      "words": [
+        "errors",
+        "crashes",
+        "monitoring"
+      ],
+      "logo": true,
+      "color": "#362D59",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "circleci",
+      "label": "CircleCI",
+      "about": "Pipelines, builds and test results in CircleCI",
+      "category": "dev",
+      "maker": "circleci.com",
+      "home": "https://www.circleci.com/mcp",
+      "url": "https://mcp.circleci.com/v1/mcp",
+      "auth": "oauth",
+      "words": [
+        "ci",
+        "builds"
+      ],
+      "logo": true,
+      "color": "#343434",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "postman",
+      "label": "Postman",
+      "about": "Collections, requests and APIs in Postman",
+      "category": "dev",
+      "maker": "postman.com",
+      "home": "https://www.postman.com/product/mcp-server/",
+      "url": "https://mcp.postman.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "api",
+        "testing"
+      ],
+      "logo": true,
+      "color": "#FF6C37",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "launchdarkly",
+      "label": "LaunchDarkly",
+      "about": "Feature flags and rollouts in LaunchDarkly",
+      "category": "dev",
+      "maker": "launchdarkly.com",
+      "home": "https://launchdarkly.com/docs/home/getting-started/mcp-hosted",
+      "url": "https://mcp.launchdarkly.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "flags",
+        "rollout"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "jam",
+      "label": "Jam",
+      "about": "Bug reports with screen, console and network logs",
+      "category": "dev",
+      "maker": "jam.dev",
+      "home": "https://jam.dev/mcp",
+      "url": "https://mcp.jam.dev/mcp",
+      "auth": "oauth",
+      "words": [
+        "bugs",
+        "qa"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "context7",
+      "label": "Context7",
+      "about": "Current docs and code samples for libraries",
+      "category": "dev",
+      "maker": "context7.com",
+      "home": "https://context7.com/docs/installation",
+      "url": "https://mcp.context7.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "docs",
+        "libraries"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "deepwiki",
+      "label": "DeepWiki",
+      "about": "Ask questions about public GitHub repositories",
+      "category": "dev",
+      "maker": "devin.ai",
+      "home": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+      "url": "https://mcp.deepwiki.com/mcp",
+      "auth": "none",
+      "words": [
+        "docs",
+        "repositories",
+        "github"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "microsoft-learn",
+      "label": "Microsoft Learn",
+      "about": "Search Microsoft's official docs and code samples",
+      "category": "dev",
+      "maker": "microsoft.com",
+      "home": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "auth": "none",
+      "words": [
+        "docs",
+        "azure",
+        "dotnet"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "mintlify",
+      "label": "Mintlify",
+      "about": "Write and manage docs sites built on Mintlify",
+      "category": "dev",
+      "maker": "mintlify.com",
+      "home": "https://www.mintlify.com/docs/ai/mintlify-mcp",
+      "url": "https://mcp.mintlify.com",
+      "auth": "oauth",
+      "words": [
+        "docs",
+        "writing"
+      ],
+      "logo": true,
+      "color": "#18E299",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "clerk",
+      "label": "Clerk",
+      "about": "Code samples and guides for Clerk sign-in",
+      "category": "dev",
+      "maker": "clerk.com",
+      "home": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server",
+      "url": "https://mcp.clerk.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "auth",
+        "login",
+        "docs"
+      ],
+      "logo": true,
+      "color": "#6C47FF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "workos",
+      "label": "WorkOS",
+      "about": "Users, organisations and single sign-on in WorkOS",
+      "category": "dev",
+      "maker": "workos.com",
+      "home": "https://workos.com/docs/mcp",
+      "url": "https://mcp.workos.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "auth",
+        "sso"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "pagerduty",
+      "label": "PagerDuty",
+      "about": "Incidents, on-call and services in PagerDuty",
+      "category": "dev",
+      "maker": "pagerduty.com",
+      "home": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
+      "url": "https://mcp.pagerduty.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "incidents",
+        "on-call"
+      ],
+      "logo": true,
+      "color": "#06AC38",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "datadog",
+      "label": "Datadog",
+      "about": "Logs, metrics and traces in Datadog",
+      "category": "dev",
+      "maker": "datadoghq.com",
+      "home": "https://docs.datadoghq.com/mcp_server/setup/",
+      "url": "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp",
+      "auth": "oauth",
+      "words": [
+        "monitoring",
+        "logs"
+      ],
+      "logo": true,
+      "color": "#632CA6",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "newrelic",
+      "label": "New Relic",
+      "about": "Telemetry, alerts and dashboards in New Relic",
+      "category": "dev",
+      "maker": "newrelic.com",
+      "home": "https://mcp.newrelic.com/",
+      "url": "https://mcp.newrelic.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "monitoring",
+        "apm"
+      ],
+      "logo": true,
+      "color": "#1CE783",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "honeycomb",
+      "label": "Honeycomb",
+      "about": "Traces, queries and boards in Honeycomb",
+      "category": "dev",
+      "maker": "honeycomb.io",
+      "home": "https://docs.honeycomb.io/integrations/mcp/configuration-guide",
+      "url": "https://mcp.honeycomb.io/mcp",
+      "auth": "oauth",
+      "words": [
+        "observability",
+        "traces"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "axiom",
+      "label": "Axiom",
+      "about": "Query logs and events stored in Axiom",
+      "category": "dev",
+      "maker": "axiom.co",
+      "home": "https://axiom.co/docs/console/intelligence/mcp-server",
+      "url": "https://mcp.axiom.co/mcp",
+      "auth": "oauth",
+      "words": [
+        "logs",
+        "observability"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "vercel",
+      "label": "Vercel",
+      "about": "Projects, deployments and logs on Vercel",
+      "category": "cloud",
+      "maker": "vercel.com",
+      "home": "https://vercel.com/docs/mcp",
+      "url": "https://mcp.vercel.com",
+      "auth": "oauth",
+      "words": [
+        "hosting",
+        "deploy"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "netlify",
+      "label": "Netlify",
+      "about": "Sites, deploys and forms on Netlify",
+      "category": "cloud",
+      "maker": "netlify.com",
+      "home": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/",
+      "url": "https://netlify-mcp.netlify.app/mcp",
+      "auth": "oauth",
+      "words": [
+        "hosting",
+        "deploy"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "supabase",
+      "label": "Supabase",
+      "about": "Databases, auth and storage in Supabase projects",
+      "category": "cloud",
+      "maker": "supabase.com",
+      "home": "https://supabase.com/mcp",
+      "url": "https://mcp.supabase.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "postgres",
+        "database",
+        "backend"
+      ],
+      "logo": true,
+      "color": "#3FCF8E",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "neon",
+      "label": "Neon",
+      "about": "Serverless Postgres databases and branches in Neon",
+      "category": "cloud",
+      "maker": "neon.tech",
+      "home": "https://neon.com/docs/ai/neon-mcp-server",
+      "url": "https://mcp.neon.tech/mcp",
+      "auth": "oauth",
+      "words": [
+        "postgres",
+        "database"
+      ],
+      "logo": true,
+      "color": "#34D59A",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cloudflare",
+      "label": "Cloudflare",
+      "about": "Workers, DNS, storage and the whole Cloudflare API",
+      "category": "cloud",
+      "maker": "cloudflare.com",
+      "home": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "cdn",
+        "dns",
+        "workers"
+      ],
+      "logo": true,
+      "color": "#F38020",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cloudflare-docs",
+      "label": "Cloudflare docs",
+      "about": "Search Cloudflare's developer documentation",
+      "category": "dev",
+      "maker": "cloudflare.com",
+      "home": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "auth": "none",
+      "words": [
+        "docs",
+        "workers"
+      ],
+      "logo": true,
+      "color": "#F38020",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cloudflare-browser",
+      "label": "Cloudflare Browser",
+      "about": "Open web pages, take screenshots and read them as text",
+      "category": "search",
+      "maker": "cloudflare.com",
+      "home": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "url": "https://browser.mcp.cloudflare.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "browser",
+        "scrape",
+        "screenshot"
+      ],
+      "logo": true,
+      "color": "#F38020",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "digitalocean",
+      "label": "DigitalOcean",
+      "about": "Droplets, apps and databases on DigitalOcean",
+      "category": "cloud",
+      "maker": "digitalocean.com",
+      "home": "https://docs.digitalocean.com/reference/mcp/configure-mcp/",
+      "url": "https://mcp.digitalocean.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "servers",
+        "hosting"
+      ],
+      "logo": true,
+      "color": "#0080FF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "fly",
+      "label": "Fly.io",
+      "about": "Apps, machines and volumes on Fly.io",
+      "category": "cloud",
+      "maker": "fly.io",
+      "home": "https://docs.fly.io/model-context-protocol",
+      "url": "https://mcp.fly.io",
+      "auth": "oauth",
+      "words": [
+        "hosting",
+        "deploy"
+      ],
+      "logo": true,
+      "color": "#24175B",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "render",
+      "label": "Render",
+      "about": "Services, databases and logs on Render",
+      "category": "cloud",
+      "maker": "render.com",
+      "home": "https://render.com/docs/mcp-server",
+      "url": "https://mcp.render.com/mcp",
+      "auth": "key",
+      "key": {
+        "help": "https://render.com/docs/api#1-create-an-api-key"
+      },
+      "words": [
+        "hosting",
+        "deploy"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "prisma",
+      "label": "Prisma Postgres",
+      "about": "Postgres databases and schema changes with Prisma",
+      "category": "cloud",
+      "maker": "prisma.io",
+      "home": "https://www.prisma.io/docs/ai/tools/mcp-server",
+      "url": "https://mcp.prisma.io/mcp",
+      "auth": "oauth",
+      "words": [
+        "postgres",
+        "database",
+        "orm"
+      ],
+      "logo": true,
+      "color": "#2D3748",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sanity",
+      "label": "Sanity",
+      "about": "Content, schemas and releases in Sanity",
+      "category": "files",
+      "maker": "sanity.io",
+      "home": "https://www.sanity.io/docs/ai/mcp-server",
+      "url": "https://mcp.sanity.io",
+      "auth": "oauth",
+      "words": [
+        "cms",
+        "content"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "lovable",
+      "label": "Lovable",
+      "about": "Build and change web apps made with Lovable",
+      "category": "ai",
+      "maker": "lovable.dev",
+      "home": "https://mcp.lovable.dev/",
+      "url": "https://mcp.lovable.dev",
+      "auth": "oauth",
+      "words": [
+        "apps",
+        "builder"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "posthog",
+      "label": "PostHog",
+      "about": "Product analytics, flags and session data in PostHog",
+      "category": "data",
+      "maker": "posthog.com",
+      "home": "https://posthog.com/docs/model-context-protocol",
+      "url": "https://mcp.posthog.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "analytics",
+        "events"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "amplitude",
+      "label": "Amplitude",
+      "about": "Charts, cohorts and product events in Amplitude",
+      "category": "data",
+      "maker": "amplitude.com",
+      "home": "https://amplitude.com/docs/mcp",
+      "url": "https://mcp.amplitude.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "analytics",
+        "events"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "mixpanel",
+      "label": "Mixpanel",
+      "about": "Reports, funnels and events in Mixpanel",
+      "category": "data",
+      "maker": "mixpanel.com",
+      "home": "https://mixpanel.com/docs/mcp",
+      "url": "https://mcp.mixpanel.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "analytics",
+        "events"
+      ],
+      "logo": true,
+      "color": "#7856FF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "motherduck",
+      "label": "MotherDuck",
+      "about": "Query DuckDB data in the MotherDuck cloud",
+      "category": "data",
+      "maker": "motherduck.com",
+      "home": "https://motherduck.com/docs/sql-reference/mcp/",
+      "url": "https://api.motherduck.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "sql",
+        "duckdb",
+        "warehouse"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "clickhouse",
+      "label": "ClickHouse Cloud",
+      "about": "Query services and tables in ClickHouse Cloud",
+      "category": "data",
+      "maker": "clickhouse.com",
+      "home": "https://clickhouse.com/docs/products/cloud/features/ai-ml/mcp/remote-mcp",
+      "url": "https://mcp.clickhouse.cloud/mcp",
+      "auth": "oauth",
+      "words": [
+        "sql",
+        "warehouse"
+      ],
+      "logo": true,
+      "color": "#FFCC01",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "hex",
+      "label": "Hex",
+      "about": "Projects, notebooks and data answers in Hex",
+      "category": "data",
+      "maker": "hex.tech",
+      "home": "https://learn.hex.tech/docs/api-integrations/mcp-server",
+      "url": "https://app.hex.tech/mcp",
+      "auth": "oauth",
+      "words": [
+        "notebooks",
+        "sql"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "alphavantage",
+      "label": "Alpha Vantage",
+      "about": "Stock, currency and economic market data",
+      "category": "data",
+      "maker": "alphavantage.co",
+      "home": "https://www.alphavantage.co/documentation/",
+      "url": "https://mcp.alphavantage.co/mcp",
+      "auth": "oauth",
+      "words": [
+        "stocks",
+        "markets",
+        "finance"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "etherscan",
+      "label": "Etherscan",
+      "about": "Ethereum blocks, transactions and accounts",
+      "category": "data",
+      "maker": "etherscan.io",
+      "home": "https://docs.etherscan.io/build-with-ai/mcp",
+      "url": "https://mcp-keyless.etherscan.io/mcp",
+      "auth": "none",
+      "words": [
+        "crypto",
+        "blockchain"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "stripe",
+      "label": "Stripe",
+      "about": "Customers, payments and invoices in Stripe",
+      "category": "payments",
+      "maker": "stripe.com",
+      "home": "https://stripe.com/docs/mcp",
+      "url": "https://mcp.stripe.com",
+      "auth": "oauth",
+      "words": [
+        "billing",
+        "invoices"
+      ],
+      "logo": true,
+      "color": "#635BFF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "paypal",
+      "label": "PayPal",
+      "about": "Orders, invoices and payments in PayPal",
+      "category": "payments",
+      "maker": "paypal.com",
+      "home": "https://developer.paypal.com/ai-tools/mcp-server",
+      "url": "https://mcp.paypal.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "billing",
+        "invoices"
+      ],
+      "logo": true,
+      "color": "#002991",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "square",
+      "label": "Square",
+      "about": "Payments, orders and catalog in Square",
+      "category": "payments",
+      "maker": "squareup.com",
+      "home": "https://developers.squareup.com/docs/mcp",
+      "url": "https://mcp.squareup.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "pos",
+        "store"
+      ],
+      "logo": true,
+      "color": "#3E4348",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "plaid",
+      "label": "Plaid",
+      "about": "Plaid dashboard data: items, usage and link health",
+      "category": "payments",
+      "maker": "plaid.com",
+      "home": "https://plaid.com/docs/resources/mcp/",
+      "url": "https://api.dashboard.plaid.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "banking",
+        "fintech"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "paddle",
+      "label": "Paddle",
+      "about": "Products, subscriptions and transactions in Paddle",
+      "category": "payments",
+      "maker": "paddle.com",
+      "home": "https://mcp.paddle.com/",
+      "url": "https://mcp.paddle.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "billing",
+        "saas"
+      ],
+      "logo": true,
+      "color": "#FDDD35",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "shippo",
+      "label": "Shippo",
+      "about": "Shipping labels, rates and tracking with Shippo",
+      "category": "shop",
+      "maker": "goshippo.com",
+      "home": "https://docs.goshippo.com/docs/Guides_general/MCPServer",
+      "url": "https://mcp.shippo.com",
+      "auth": "oauth",
+      "words": [
+        "shipping",
+        "labels"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "hubspot",
+      "label": "HubSpot",
+      "about": "Contacts, companies and deals in HubSpot",
+      "category": "crm",
+      "maker": "hubspot.com",
+      "home": "https://developers.hubspot.com/ai-tools/mcp",
+      "url": "https://mcp.hubspot.com/",
+      "auth": "oauth-client",
+      "clientHelp": "https://developers.hubspot.com/ai-tools/mcp",
+      "words": [
+        "crm",
+        "sales"
+      ],
+      "logo": true,
+      "color": "#FF7A59",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "attio",
+      "label": "Attio",
+      "about": "People, companies and lists in Attio",
+      "category": "crm",
+      "maker": "attio.com",
+      "home": "https://www.attio.com/mcp",
+      "url": "https://mcp.attio.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "crm",
+        "sales"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "close",
+      "label": "Close",
+      "about": "Leads, calls and pipelines in Close",
+      "category": "crm",
+      "maker": "close.com",
+      "home": "https://www.close.com/mcp",
+      "url": "https://mcp.close.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "crm",
+        "sales"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "intercom",
+      "label": "Intercom",
+      "about": "Conversations, contacts and tickets in Intercom",
+      "category": "support",
+      "maker": "intercom.com",
+      "home": "https://developers.intercom.com/docs/guides/mcp",
+      "url": "https://mcp.intercom.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "support",
+        "helpdesk"
+      ],
+      "logo": true,
+      "color": "#6AFDEF",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "buffer",
+      "label": "Buffer",
+      "about": "Plan and schedule social media posts in Buffer",
+      "category": "marketing",
+      "maker": "buffer.com",
+      "home": "https://developers.buffer.com/guides/integrations/mcp.html",
+      "url": "https://mcp.buffer.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "social",
+        "posts"
+      ],
+      "logo": true,
+      "color": "#231F20",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "bitly",
+      "label": "Bitly",
+      "about": "Short links, QR codes and click counts in Bitly",
+      "category": "marketing",
+      "maker": "bitly.com",
+      "home": "https://dev.bitly.com/bitly-mcp/",
+      "url": "https://api-ssl.bitly.com/v4/mcp",
+      "auth": "oauth",
+      "words": [
+        "links",
+        "qr"
+      ],
+      "logo": true,
+      "color": "#EE6123",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "typeform",
+      "label": "Typeform",
+      "about": "Forms, surveys and their answers in Typeform",
+      "category": "marketing",
+      "maker": "typeform.com",
+      "home": "https://www.typeform.com/developers/get-started/mcp/",
+      "url": "https://api.typeform.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "forms",
+        "surveys"
+      ],
+      "logo": true,
+      "color": "#262627",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "jotform",
+      "label": "Jotform",
+      "about": "Forms and submissions in Jotform",
+      "category": "marketing",
+      "maker": "jotform.com",
+      "home": "https://docs.jotform.com/mcp",
+      "url": "https://mcp.jotform.com/",
+      "auth": "oauth",
+      "words": [
+        "forms",
+        "surveys"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "bird",
+      "label": "Bird",
+      "about": "Messages, contacts and campaigns on Bird",
+      "category": "marketing",
+      "maker": "bird.com",
+      "home": "https://bird.com/docs/ai/mcp-server",
+      "url": "https://mcp.bird.com",
+      "auth": "oauth",
+      "words": [
+        "sms",
+        "whatsapp",
+        "email"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "resend",
+      "label": "Resend",
+      "about": "Send mail and manage domains with Resend",
+      "category": "mail",
+      "maker": "resend.com",
+      "home": "https://resend.com/docs/mcp-server",
+      "url": "https://mcp.resend.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "email",
+        "sending"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "kiwi",
+      "label": "Kiwi.com",
+      "about": "Search flights and fares on Kiwi.com",
+      "category": "travel",
+      "maker": "kiwi.com",
+      "home": "https://www.kiwi.com/en/pages/mcp/",
+      "url": "https://mcp.kiwi.com",
+      "auth": "none",
+      "words": [
+        "flights",
+        "booking"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "trivago",
+      "label": "trivago",
+      "about": "Compare hotel prices across booking sites with trivago",
+      "category": "travel",
+      "maker": "trivago.com",
+      "home": "https://mcp.trivago.com/",
+      "url": "https://mcp.trivago.com/mcp",
+      "auth": "none",
+      "words": [
+        "hotels",
+        "booking"
+      ],
+      "logo": true,
+      "color": "#E32851",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "peek",
+      "label": "Peek",
+      "about": "Find tours, activities and things to do",
+      "category": "travel",
+      "maker": "peek.com",
+      "home": "https://www.peek.com/mcp",
+      "url": "https://mcp.peek.com",
+      "auth": "none",
+      "words": [
+        "activities",
+        "tours"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "mapbox",
+      "label": "Mapbox",
+      "about": "Geocoding, routes and maps from Mapbox",
+      "category": "travel",
+      "maker": "mapbox.com",
+      "home": "https://docs.mapbox.com/location-ai/mcp-servers/mcp-server/",
+      "url": "https://mcp.mapbox.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "maps",
+        "places",
+        "directions"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "myio",
+      "label": "myIO",
+      "about": "Check and control a myIO smart home",
+      "category": "home",
+      "maker": "myio.hu",
+      "home": "https://myio.hu/en/blog/talk-to-your-home",
+      "url": "https://mcp.myio.hu/mcp",
+      "auth": "oauth",
+      "words": [
+        "smart home",
+        "lights",
+        "heating"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "elevenlabs",
+      "label": "ElevenLabs",
+      "about": "Speech, voices and sound effects from ElevenLabs",
+      "category": "media",
+      "maker": "elevenlabs.io",
+      "home": "https://elevenlabs.io/mcp",
+      "url": "https://api.us.elevenlabs.io/v1/mcp",
+      "auth": "oauth",
+      "words": [
+        "voice",
+        "audio",
+        "tts"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "runway",
+      "label": "Runway",
+      "about": "Generate and edit video and images with Runway",
+      "category": "media",
+      "maker": "runwayml.com",
+      "home": "https://runway.com/mcp",
+      "url": "https://mcp.runwayml.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "video",
+        "images"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "heygen",
+      "label": "HeyGen",
+      "about": "Avatar videos and translations from HeyGen",
+      "category": "media",
+      "maker": "heygen.com",
+      "home": "https://developers.heygen.com/mcp/overview",
+      "url": "https://mcp.heygen.com/mcp/v1/",
+      "auth": "oauth",
+      "words": [
+        "video",
+        "avatars"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "invideo",
+      "label": "invideo",
+      "about": "Make videos from a script or idea with invideo",
+      "category": "media",
+      "maker": "invideo.io",
+      "home": "https://invideo.io/mcp",
+      "url": "https://mcp.invideo.io/mcp",
+      "auth": "oauth",
+      "words": [
+        "video",
+        "editing"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "mux",
+      "label": "Mux",
+      "about": "Video assets, streams and playback data in Mux",
+      "category": "media",
+      "maker": "mux.com",
+      "home": "https://www.mux.com/docs/integrations/mcp-server",
+      "url": "https://mcp.mux.com",
+      "auth": "oauth",
+      "words": [
+        "video",
+        "streaming"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cloudinary",
+      "label": "Cloudinary",
+      "about": "Upload, find and transform images and videos",
+      "category": "media",
+      "maker": "cloudinary.com",
+      "home": "https://cloudinary.com/documentation/cloudinary_llm_mcp",
+      "url": "https://asset-management.mcp.cloudinary.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "images",
+        "video",
+        "assets"
+      ],
+      "logo": true,
+      "color": "#3448C5",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "exa",
+      "label": "Exa",
+      "about": "Web search and page content built for AI",
+      "category": "search",
+      "maker": "exa.ai",
+      "home": "https://www.exa.ai/mcp",
+      "url": "https://mcp.exa.ai/mcp",
+      "auth": "oauth",
+      "words": [
+        "search",
+        "web"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "tavily",
+      "label": "Tavily",
+      "about": "Web search, extraction and crawling",
+      "category": "search",
+      "maker": "tavily.com",
+      "home": "https://docs.tavily.com/documentation/mcp",
+      "url": "https://mcp.tavily.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "search",
+        "web",
+        "crawl"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "you",
+      "label": "You.com",
+      "about": "Web and news search from You.com",
+      "category": "search",
+      "maker": "you.com",
+      "home": "https://www.you.com/mcp",
+      "url": "https://api.you.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "search",
+        "web",
+        "news"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "parallel",
+      "label": "Parallel Search",
+      "about": "Web search with page excerpts from Parallel",
+      "category": "search",
+      "maker": "parallel.ai",
+      "home": "https://docs.parallel.ai/integrations/mcp/quickstart",
+      "url": "https://search.parallel.ai/mcp",
+      "auth": "none",
+      "words": [
+        "search",
+        "web"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "apify",
+      "label": "Apify",
+      "about": "Run Apify actors that scrape and automate web sites",
+      "category": "search",
+      "maker": "apify.com",
+      "home": "https://docs.apify.com/mcp",
+      "url": "https://mcp.apify.com/",
+      "auth": "oauth",
+      "words": [
+        "scrape",
+        "crawl"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "browserless",
+      "label": "Browserless",
+      "about": "Hosted browsers that open pages and read them",
+      "category": "search",
+      "maker": "browserless.io",
+      "home": "https://docs.browserless.io/mcp/browserless-mcp-server/setup",
+      "url": "https://mcp.browserless.io/mcp",
+      "auth": "oauth",
+      "words": [
+        "browser",
+        "scrape"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "huggingface",
+      "label": "Hugging Face",
+      "about": "Models, datasets and Spaces on Hugging Face",
+      "category": "ai",
+      "maker": "huggingface.co",
+      "home": "https://huggingface.co/docs/hub/agents-mcp",
+      "url": "https://huggingface.co/mcp",
+      "auth": "oauth",
+      "words": [
+        "models",
+        "datasets",
+        "ml"
+      ],
+      "logo": true,
+      "color": "#FFD21E",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "fal",
+      "label": "fal",
+      "about": "Run image, video and audio models on fal",
+      "category": "ai",
+      "maker": "fal.ai",
+      "home": "https://www.fal.ai/mcp",
+      "url": "https://mcp.fal.ai/mcp",
+      "auth": "oauth",
+      "words": [
+        "images",
+        "video",
+        "models"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "replicate",
+      "label": "Replicate",
+      "about": "Find and run open models on Replicate",
+      "category": "ai",
+      "maker": "replicate.com",
+      "home": "https://replicate.com/docs/reference/mcp",
+      "url": "https://mcp.replicate.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "models",
+        "images"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "assemblyai",
+      "label": "AssemblyAI",
+      "about": "Speech to text and audio understanding",
+      "category": "ai",
+      "maker": "assemblyai.com",
+      "home": "https://www.assemblyai.com/docs/mcp-server",
+      "url": "https://mcp.assemblyai.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "transcription",
+        "speech"
+      ],
+      "logo": false,
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "zapier",
+      "label": "Zapier",
+      "about": "Actions in thousands of apps through Zapier",
+      "category": "automation",
+      "maker": "zapier.com",
+      "home": "https://www.zapier.com/mcp",
+      "url": "https://mcp.zapier.com/api/v1/connect",
+      "auth": "oauth",
+      "words": [
+        "automation",
+        "workflows"
+      ],
+      "logo": true,
+      "color": "#FF4F00",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "make",
+      "label": "Make",
+      "about": "Run and manage scenarios in Make",
+      "category": "automation",
+      "maker": "make.com",
+      "home": "https://developers.make.com/mcp-server",
+      "url": "https://mcp.make.com/v2",
+      "auth": "oauth",
+      "words": [
+        "automation",
+        "workflows"
+      ],
+      "logo": true,
+      "color": "#6D00CC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ifttt",
+      "label": "IFTTT",
+      "about": "Applets that link apps and smart devices",
+      "category": "automation",
+      "maker": "ifttt.com",
+      "home": "https://ifttt.com/mcp",
+      "url": "https://ifttt.com/mcp",
+      "auth": "oauth",
+      "words": [
+        "automation",
+        "smart home"
+      ],
+      "logo": true,
+      "color": "#000000",
+      "checked": "2026-12-12"
+    }
+  ]
+}

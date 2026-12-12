@@ -1,0 +1,691 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "services": {
+    "picks": [
+      {
+        "id": "notion",
+        "why": "Your notes and docs become pages that agents can read and write."
+      },
+      {
+        "id": "linear",
+        "why": "Agents file, update and close issues where your team already plans."
+      },
+      {
+        "id": "figma",
+        "why": "Agents read the real frames and styles, not a picture of them."
+      },
+      {
+        "id": "deepwiki",
+        "why": "Nothing to sign in to: ask about any public GitHub repository."
+      },
+      {
+        "id": "sentry",
+        "why": "Agents see the error, the stack and the release that caused it."
+      },
+      {
+        "id": "stripe",
+        "why": "Payments, customers and invoices without opening the dashboard."
+      }
+    ],
+    "uses": [
+      {
+        "id": "answer-mail",
+        "label": "Answer my mail",
+        "about": "Read, sort and draft replies, with your calendar and files at hand.",
+        "items": [
+          "gmail",
+          "google-calendar",
+          "google-drive",
+          "calendly"
+        ]
+      },
+      {
+        "id": "plan-week",
+        "label": "Plan my week",
+        "about": "See free time, book meetings and line up your tasks.",
+        "items": [
+          "google-calendar",
+          "todoist",
+          "calendly",
+          "cal-com",
+          "akiflow",
+          "google-tasks"
+        ]
+      },
+      {
+        "id": "follow-shop",
+        "label": "Follow my shop",
+        "about": "Payments, orders and parcels in one place.",
+        "items": [
+          "stripe",
+          "shippo",
+          "square",
+          "paypal",
+          "paddle"
+        ]
+      },
+      {
+        "id": "track-work",
+        "label": "Track my team's work",
+        "about": "Issues, boards and projects, kept up to date by your agents.",
+        "items": [
+          "jira",
+          "linear",
+          "asana",
+          "clickup",
+          "monday",
+          "basecamp"
+        ]
+      },
+      {
+        "id": "fix-errors",
+        "label": "Fix errors in my app",
+        "about": "From the error report to the code and back.",
+        "items": [
+          "sentry",
+          "github",
+          "datadog",
+          "pagerduty",
+          "newrelic",
+          "honeycomb"
+        ]
+      },
+      {
+        "id": "ship-site",
+        "label": "Put my site online",
+        "about": "Deploy, watch and roll back web sites and apps.",
+        "items": [
+          "vercel",
+          "netlify",
+          "cloudflare",
+          "github",
+          "fly",
+          "render"
+        ]
+      },
+      {
+        "id": "read-data",
+        "label": "Look into my data",
+        "about": "Ask questions of your product events, tables and sheets.",
+        "items": [
+          "bigquery",
+          "posthog",
+          "mixpanel",
+          "amplitude",
+          "airtable",
+          "clickhouse"
+        ]
+      },
+      {
+        "id": "search-web",
+        "label": "Find things on the web",
+        "about": "Search, open and read pages for your agents.",
+        "items": [
+          "exa",
+          "tavily",
+          "parallel",
+          "you",
+          "apify",
+          "cloudflare-browser"
+        ]
+      },
+      {
+        "id": "keep-notes",
+        "label": "Keep my notes in order",
+        "about": "Notes, saved links and meeting notes in one reach.",
+        "items": [
+          "notion",
+          "evernote",
+          "raindrop",
+          "granola",
+          "google-docs"
+        ]
+      },
+      {
+        "id": "sell",
+        "label": "Sell and follow up",
+        "about": "Contacts, deals and the next meeting with a customer.",
+        "items": [
+          "hubspot",
+          "attio",
+          "close",
+          "calendly"
+        ]
+      },
+      {
+        "id": "help-customers",
+        "label": "Help my customers",
+        "about": "Answer tickets and see who the customer is.",
+        "items": [
+          "intercom",
+          "hubspot",
+          "gmail"
+        ]
+      },
+      {
+        "id": "make-media",
+        "label": "Make videos and sound",
+        "about": "Voices, avatar videos and edited clips.",
+        "items": [
+          "elevenlabs",
+          "heygen",
+          "runway",
+          "invideo",
+          "cloudinary"
+        ]
+      },
+      {
+        "id": "plan-trip",
+        "label": "Plan a trip",
+        "about": "Flights, hotels, places and things to do.",
+        "items": [
+          "kiwi",
+          "trivago",
+          "peek",
+          "google-maps"
+        ]
+      },
+      {
+        "id": "design-team",
+        "label": "Design with my team",
+        "about": "Frames, boards and the sites built from them.",
+        "items": [
+          "figma",
+          "miro",
+          "webflow",
+          "wix"
+        ]
+      },
+      {
+        "id": "run-cloud",
+        "label": "Run my databases",
+        "about": "Postgres, documents and storage in the cloud.",
+        "items": [
+          "supabase",
+          "neon",
+          "prisma",
+          "firestore",
+          "motherduck"
+        ]
+      },
+      {
+        "id": "automate",
+        "label": "Link my other apps",
+        "about": "Let agents start actions in thousands of apps.",
+        "items": [
+          "zapier",
+          "make",
+          "ifttt"
+        ]
+      }
+    ],
+    "sets": [
+      {
+        "id": "web-app",
+        "label": "Ship a web app",
+        "about": "Code, deploys, errors and the issues that come from them.",
+        "items": [
+          "github",
+          "vercel",
+          "sentry",
+          "supabase",
+          "linear"
+        ]
+      },
+      {
+        "id": "my-week",
+        "label": "Run my week",
+        "about": "Mail, calendar, tasks and notes that agents keep in step.",
+        "items": [
+          "gmail",
+          "google-calendar",
+          "todoist",
+          "notion"
+        ]
+      },
+      {
+        "id": "small-shop",
+        "label": "Run a small shop",
+        "about": "Payments, parcels, forms and the mail with your buyers.",
+        "items": [
+          "stripe",
+          "shippo",
+          "typeform",
+          "gmail"
+        ]
+      },
+      {
+        "id": "product-team",
+        "label": "Product team",
+        "about": "Plans, designs, docs and the chat about them.",
+        "items": [
+          "linear",
+          "figma",
+          "notion",
+          "slack"
+        ]
+      },
+      {
+        "id": "customers",
+        "label": "Look after customers",
+        "about": "Tickets, contacts and the next call.",
+        "items": [
+          "intercom",
+          "hubspot",
+          "calendly",
+          "gmail"
+        ]
+      },
+      {
+        "id": "research",
+        "label": "Research a topic",
+        "about": "Search the web, read code and keep what you find.",
+        "items": [
+          "exa",
+          "deepwiki",
+          "raindrop",
+          "notion"
+        ]
+      }
+    ],
+    "goesWith": {
+      "jira": [
+        "github",
+        "sentry",
+        "slack",
+        "figma"
+      ],
+      "linear": [
+        "github",
+        "sentry",
+        "figma",
+        "slack"
+      ],
+      "github": [
+        "vercel",
+        "sentry",
+        "linear",
+        "circleci"
+      ],
+      "notion": [
+        "google-drive",
+        "slack",
+        "linear",
+        "granola"
+      ],
+      "gmail": [
+        "google-calendar",
+        "google-drive",
+        "calendly",
+        "todoist"
+      ],
+      "google-calendar": [
+        "gmail",
+        "calendly",
+        "todoist",
+        "granola"
+      ],
+      "google-drive": [
+        "google-docs",
+        "google-sheets",
+        "gmail",
+        "notion"
+      ],
+      "figma": [
+        "miro",
+        "webflow",
+        "linear",
+        "notion"
+      ],
+      "stripe": [
+        "hubspot",
+        "intercom",
+        "shippo",
+        "paypal"
+      ],
+      "slack": [
+        "notion",
+        "linear",
+        "jira",
+        "google-drive"
+      ],
+      "sentry": [
+        "github",
+        "linear",
+        "pagerduty",
+        "datadog"
+      ],
+      "vercel": [
+        "github",
+        "sentry",
+        "supabase",
+        "neon"
+      ],
+      "supabase": [
+        "vercel",
+        "github",
+        "sentry",
+        "posthog"
+      ],
+      "posthog": [
+        "sentry",
+        "github",
+        "linear",
+        "bigquery"
+      ],
+      "hubspot": [
+        "gmail",
+        "calendly",
+        "intercom",
+        "stripe"
+      ],
+      "todoist": [
+        "google-calendar",
+        "gmail",
+        "notion",
+        "akiflow"
+      ],
+      "cloudflare": [
+        "github",
+        "sentry",
+        "cloudflare-docs",
+        "vercel"
+      ],
+      "asana": [
+        "slack",
+        "google-drive",
+        "figma",
+        "github"
+      ],
+      "intercom": [
+        "hubspot",
+        "stripe",
+        "notion",
+        "linear"
+      ],
+      "airtable": [
+        "zapier",
+        "google-sheets",
+        "notion",
+        "typeform"
+      ]
+    }
+  },
+  "identities": {
+    "picks": [
+      {
+        "id": "code-reviewer",
+        "why": "Reads a diff for real bugs and holes, and skips the noise."
+      },
+      {
+        "id": "debugger",
+        "why": "Starts from the error and works back to the root cause."
+      },
+      {
+        "id": "technical-writer",
+        "why": "Turns what your code does into docs that people can follow."
+      },
+      {
+        "id": "product-manager",
+        "why": "Weighs what to build next against what users need."
+      },
+      {
+        "id": "ui-designer",
+        "why": "Gives your screens a clear layout and a system to reuse."
+      },
+      {
+        "id": "security-auditor",
+        "why": "Looks for the flaws an attacker would try first."
+      }
+    ],
+    "uses": [
+      {
+        "id": "review-code",
+        "label": "Review my code",
+        "about": "Bugs, security holes, schema and design, before they merge.",
+        "items": [
+          "code-reviewer",
+          "security-auditor",
+          "architect-reviewer",
+          "database-reviewer"
+        ]
+      },
+      {
+        "id": "build-web",
+        "label": "Build a web app",
+        "about": "From the database to the screen.",
+        "items": [
+          "fullstack-developer",
+          "frontend-architect",
+          "react-specialist",
+          "backend-developer"
+        ]
+      },
+      {
+        "id": "fix-bug",
+        "label": "Fix a bug",
+        "about": "Find the cause of an error, a slow spot or an outage.",
+        "items": [
+          "debugger",
+          "devops-troubleshooter",
+          "performance-engineer"
+        ]
+      },
+      {
+        "id": "ship",
+        "label": "Ship to production",
+        "about": "Pipelines, containers and safe rollouts.",
+        "items": [
+          "deployment-engineer",
+          "devops-engineer",
+          "docker-expert",
+          "sre-engineer"
+        ]
+      },
+      {
+        "id": "design-ui",
+        "label": "Design an interface",
+        "about": "Screens, research and a design system that everyone can use.",
+        "items": [
+          "ui-designer",
+          "ux-researcher",
+          "design-system-architect",
+          "accessibility-specialist"
+        ]
+      },
+      {
+        "id": "write-docs",
+        "label": "Write the docs",
+        "about": "API references, guides and tutorials.",
+        "items": [
+          "technical-writer",
+          "api-documenter",
+          "tutorial-engineer"
+        ]
+      },
+      {
+        "id": "understand-data",
+        "label": "Understand my data",
+        "about": "Queries, charts and what the numbers mean.",
+        "items": [
+          "data-analyst",
+          "sql-pro",
+          "data-scientist",
+          "data-visualization"
+        ]
+      },
+      {
+        "id": "research-market",
+        "label": "Research a market",
+        "about": "Customers, competitors and where things are going.",
+        "items": [
+          "market-researcher",
+          "competitive-analyst",
+          "research-analyst",
+          "trend-analyst"
+        ]
+      },
+      {
+        "id": "plan-project",
+        "label": "Plan a project",
+        "about": "Scope, order, structure and the next sprint.",
+        "items": [
+          "project-manager",
+          "product-manager",
+          "architect",
+          "scrum-master"
+        ]
+      },
+      {
+        "id": "build-mobile",
+        "label": "Build a mobile app",
+        "about": "iOS, Android or both from one code base.",
+        "items": [
+          "swift-expert",
+          "kotlin-specialist",
+          "flutter-expert",
+          "expo-react-native-expert"
+        ]
+      },
+      {
+        "id": "grow-product",
+        "label": "Grow my product",
+        "about": "Search ranking, pages that convert and content.",
+        "items": [
+          "seo-specialist",
+          "content-marketer",
+          "landing-page-copywriter",
+          "marketing-analyst"
+        ]
+      },
+      {
+        "id": "secure-code",
+        "label": "Make my code safe",
+        "about": "Threats, tests by an attacker's hand and safe packages.",
+        "items": [
+          "security-auditor",
+          "threat-modeling-expert",
+          "penetration-tester",
+          "dependency-manager"
+        ]
+      }
+    ],
+    "sets": [
+      {
+        "id": "web-team",
+        "label": "Web product team",
+        "about": "A designer, a web developer and a reviewer who checks their work.",
+        "items": [
+          "ui-designer",
+          "fullstack-developer",
+          "code-reviewer"
+        ]
+      },
+      {
+        "id": "api-team",
+        "label": "API team",
+        "about": "Design the API, build it, test it and document it.",
+        "items": [
+          "api-designer",
+          "backend-developer",
+          "test-automator",
+          "api-documenter"
+        ]
+      },
+      {
+        "id": "release-crew",
+        "label": "Release crew",
+        "about": "Ship, watch and answer when something breaks.",
+        "items": [
+          "deployment-engineer",
+          "sre-engineer",
+          "incident-responder"
+        ]
+      },
+      {
+        "id": "data-team",
+        "label": "Data team",
+        "about": "Pipelines, questions and the charts that answer them.",
+        "items": [
+          "data-engineer",
+          "data-analyst",
+          "data-visualization"
+        ]
+      },
+      {
+        "id": "launch",
+        "label": "Launch a product",
+        "about": "Decide what goes out, write the page and get it found.",
+        "items": [
+          "product-manager",
+          "landing-page-copywriter",
+          "seo-specialist"
+        ]
+      },
+      {
+        "id": "mobile-team",
+        "label": "Mobile app team",
+        "about": "Screens, both platforms and the tests across them.",
+        "items": [
+          "ui-designer",
+          "swift-expert",
+          "kotlin-specialist",
+          "qa-expert"
+        ]
+      }
+    ],
+    "goesWith": {
+      "code-reviewer": [
+        "test-automator",
+        "security-auditor",
+        "refactoring-specialist"
+      ],
+      "debugger": [
+        "test-automator",
+        "performance-engineer",
+        "devops-troubleshooter"
+      ],
+      "technical-writer": [
+        "api-documenter",
+        "tutorial-engineer",
+        "ux-microcopy-reviewer"
+      ],
+      "product-manager": [
+        "ux-researcher",
+        "project-manager",
+        "market-researcher"
+      ],
+      "ui-designer": [
+        "design-system-architect",
+        "accessibility-specialist",
+        "frontend-architect"
+      ],
+      "security-auditor": [
+        "threat-modeling-expert",
+        "penetration-tester",
+        "dependency-manager"
+      ],
+      "fullstack-developer": [
+        "code-reviewer",
+        "test-automator",
+        "ui-designer"
+      ],
+      "backend-developer": [
+        "api-designer",
+        "database-reviewer",
+        "test-automator"
+      ],
+      "data-analyst": [
+        "sql-pro",
+        "data-visualization",
+        "data-engineer"
+      ],
+      "deployment-engineer": [
+        "sre-engineer",
+        "docker-expert",
+        "incident-responder"
+      ]
+    }
+  }
+}

@@ -1,5 +1,5 @@
 // Checks the catalog files. Bun only, no packages.
-//   bun check.ts                 the form of services.json, identities.json and the logos
+//   bun check.ts                 the form of services.json, identities.json, curated.json and the logos
 //   bun check.ts --live          also asks every server one unsigned `initialize` and reads its sign-in metadata
 //   bun check.ts --live --write  also sets `checked` to today on every server that passed
 //   bun check.ts --live --only linear,notion   live check for these ids only
@@ -172,6 +172,75 @@ export function checkIdentities(doc: any, root = ROOT): Problem[] {
     else {
       const sha = createHash("sha256").update(readFileSync(f)).digest("hex");
       if (s?.sha256 !== sha) add(w, `sha256 does not match identities/${s.id}.md (${sha})`);
+    }
+  }
+  return p;
+}
+
+// ---- curated.json: picks, uses, starter sets and "goes well with", per kind ----
+
+const CURATED_KINDS = { services: "service", identities: "identity" } as const;
+type CuratedKind = keyof typeof CURATED_KINDS;
+/** Words that say we measured something: the page shows only what we chose, and calls a pick a pick. */
+const MEASURE = /\b(?:popular|trending|most[- ](?:used|loved|liked)|best[- ]?sell\w*|top[- ]?\d+|#\s*\d|\d[\d,.]*\s*(?:k|m|%|users|teams|people|installs|downloads|stars))\b/i;
+/** Our own words: one line, no address, no markup. */
+function wordsProblem(v: unknown, max: number): string | null {
+  if (typeof v !== "string" || !v.trim() || v.length > max || /[\n\r]/.test(v)) return `must be one line of 1-${max} characters`;
+  if (/https?:|www\.|[<>{}\[\]`*_|\\]/i.test(v) || /[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e]/.test(v)) return "must be plain words";
+  if (MEASURE.test(v)) return "must not claim a measure";
+  return null;
+}
+
+/** curated.json: every id exists in services.json or identities.json, our own plain words of at most 90 characters. */
+export function checkCurated(doc: any, known: Record<CuratedKind, Set<string>>): Problem[] {
+  const p: Problem[] = [];
+  const add = (where: string, msg: string) => p.push({ where, msg });
+  if (doc?.version !== 1) add("curated.json", "version must be 1");
+  if (!DAY.test(doc?.updated ?? "")) add("curated.json", "updated must be YYYY-MM-DD");
+  for (const kind of Object.keys(CURATED_KINDS) as CuratedKind[]) {
+    const part = doc?.[kind];
+    if (part === undefined) continue;
+    const one = CURATED_KINDS[kind], has = known[kind];
+    const item = (where: string, id: unknown) => { if (typeof id !== "string" || !has.has(id)) add(where, `unknown ${one} ${String(id)}`); };
+    const words = (where: string, field: string, v: unknown, max: number) => { const m = wordsProblem(v, max); if (m) add(where, `${field} ${m}`); };
+    if (typeof part !== "object" || part === null) { add(kind, "must be an object"); continue; }
+    if (part.picks !== undefined) {
+      if (!Array.isArray(part.picks) || part.picks.length > 12) add(`${kind}.picks`, "must be a list of at most 12");
+      else {
+        const seen = new Set<string>();
+        part.picks.forEach((x: any, i: number) => {
+          const w = `${kind}.picks[${i}]`;
+          if (!has.has(x?.id)) return add(w, `unknown ${one} ${x?.id}`);
+          if (seen.has(x.id)) add(`${w} ${x.id}`, "duplicate id");
+          seen.add(x.id);
+          words(`${w} ${x.id}`, "why", x?.why, 90);
+        });
+      }
+    }
+    for (const g of ["uses", "sets"] as const) {
+      if (part[g] === undefined) continue;
+      if (!Array.isArray(part[g]) || part[g].length > 24) { add(`${kind}.${g}`, "must be a list of at most 24"); continue; }
+      const ids = new Set<string>(), min = g === "sets" ? 2 : 1;
+      part[g].forEach((x: any, i: number) => {
+        const w = `${kind}.${g}[${i}] ${x?.id ?? "?"}`;
+        if (!ID.test(x?.id ?? "")) add(w, "id must match ^[a-z0-9][a-z0-9-]{0,27}$");
+        if (ids.has(x?.id)) add(w, "duplicate id");
+        ids.add(x?.id);
+        words(w, "label", x?.label, 40);
+        words(w, "about", x?.about, 90);
+        if (!Array.isArray(x?.items) || x.items.length < min || x.items.length > 8) return add(w, `a ${g === "sets" ? "set" : "use"} needs ${min}-8 items`);
+        const seen = new Set<string>();
+        for (const id of x.items) { item(w, id); if (seen.has(id)) add(w, `${id} is in the list twice`); seen.add(id); }
+      });
+    }
+    if (part.goesWith !== undefined) {
+      if (typeof part.goesWith !== "object" || part.goesWith === null || Array.isArray(part.goesWith)) { add(`${kind}.goesWith`, "must be an object of id: [ids]"); continue; }
+      for (const [id, list] of Object.entries(part.goesWith)) {
+        const w = `${kind}.goesWith.${id}`;
+        item(w, id);
+        if (!Array.isArray(list) || !list.length || list.length > 8) { add(w, "must name 1-8 ids"); continue; }
+        for (const x of list) { item(w, x); if (x === id) add(w, "goes well with itself"); }
+      }
     }
   }
   return p;
@@ -360,7 +429,12 @@ if (import.meta.main) {
   const read = (f: string) => JSON.parse(readFileSync(join(ROOT, f), "utf8"));
   const services = read("services.json");
   problems.push(...checkServices(services));
-  if (existsSync(join(ROOT, "identities.json"))) problems.push(...checkIdentities(read("identities.json")));
+  const identities = existsSync(join(ROOT, "identities.json")) ? read("identities.json") : null;
+  if (identities) problems.push(...checkIdentities(identities));
+  if (existsSync(join(ROOT, "curated.json"))) {
+    const ids = (l: any) => new Set<string>((Array.isArray(l) ? l : []).map((x: any) => x?.id));
+    problems.push(...checkCurated(read("curated.json"), { services: ids(services.servers), identities: ids(identities?.identities) }));
+  }
   for (const x of problems) console.log(`ERROR ${x.where}: ${x.msg}`);
   console.log(`form: ${services.servers.length} servers, ${problems.length} errors`);
   let failed = 0;

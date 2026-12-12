@@ -4,83 +4,103 @@
   "categories": [
     {
       "id": "mail",
-      "label": "Mail and calendar"
+      "label": "Mail and calendar",
+      "icon": "mail"
     },
     {
       "id": "files",
-      "label": "Files and documents"
+      "label": "Files and documents",
+      "icon": "folder"
     },
     {
       "id": "notes",
-      "label": "Notes and knowledge"
+      "label": "Notes and knowledge",
+      "icon": "notebook-pen"
     },
     {
       "id": "tasks",
-      "label": "Tasks and projects"
+      "label": "Tasks and projects",
+      "icon": "list-checks"
     },
     {
       "id": "chat",
-      "label": "Chat and meetings"
+      "label": "Chat and meetings",
+      "icon": "message-circle"
     },
     {
       "id": "design",
-      "label": "Design and sites"
+      "label": "Design and sites",
+      "icon": "palette"
     },
     {
       "id": "dev",
-      "label": "Development"
+      "label": "Development",
+      "icon": "code"
     },
     {
       "id": "cloud",
-      "label": "Cloud and hosting"
+      "label": "Cloud and hosting",
+      "icon": "cloud"
     },
     {
       "id": "data",
-      "label": "Data and analytics"
+      "label": "Data and analytics",
+      "icon": "chart-column"
     },
     {
       "id": "payments",
-      "label": "Payments and finance"
+      "label": "Payments and finance",
+      "icon": "credit-card"
     },
     {
       "id": "shop",
-      "label": "Shops and shipping"
+      "label": "Shops and shipping",
+      "icon": "shopping-bag"
     },
     {
       "id": "crm",
-      "label": "Sales and CRM"
+      "label": "Sales and CRM",
+      "icon": "handshake"
     },
     {
       "id": "marketing",
-      "label": "Marketing and forms"
+      "label": "Marketing and forms",
+      "icon": "megaphone"
     },
     {
       "id": "support",
-      "label": "Customer support"
+      "label": "Customer support",
+      "icon": "life-buoy"
     },
     {
       "id": "travel",
-      "label": "Travel and maps"
+      "label": "Travel and maps",
+      "icon": "plane"
     },
     {
       "id": "home",
-      "label": "Home"
+      "label": "Home",
+      "icon": "house"
     },
     {
       "id": "media",
-      "label": "Media"
+      "label": "Media",
+      "icon": "film"
     },
     {
       "id": "search",
-      "label": "Search and web"
+      "label": "Search and web",
+      "icon": "search"
     },
     {
       "id": "ai",
-      "label": "AI models"
+      "label": "AI models",
+      "icon": "sparkles"
     },
     {
       "id": "automation",
-      "label": "Automation"
+      "label": "Automation",
+      "icon": "workflow"
     }
   ],
   "servers": [

@@ -4,59 +4,73 @@
   "categories": [
     {
       "id": "lead",
-      "label": "Planning and leading"
+      "label": "Planning and leading",
+      "icon": "compass"
     },
     {
       "id": "backend",
-      "label": "Backend"
+      "label": "Backend",
+      "icon": "server"
     },
     {
       "id": "frontend",
-      "label": "Frontend"
+      "label": "Frontend",
+      "icon": "panels-top-left"
     },
     {
       "id": "mobile",
-      "label": "Mobile"
+      "label": "Mobile",
+      "icon": "smartphone"
     },
     {
       "id": "data",
-      "label": "Data and AI"
+      "label": "Data and AI",
+      "icon": "database"
     },
     {
       "id": "devops",
-      "label": "Infrastructure"
+      "label": "Infrastructure",
+      "icon": "container"
     },
     {
       "id": "quality",
-      "label": "Testing and quality"
+      "label": "Testing and quality",
+      "icon": "bug"
     },
     {
       "id": "review",
-      "label": "Code review"
+      "label": "Code review",
+      "icon": "eye"
     },
     {
       "id": "security",
-      "label": "Security"
+      "label": "Security",
+      "icon": "shield-check"
     },
     {
       "id": "design",
-      "label": "Design"
+      "label": "Design",
+      "icon": "palette"
     },
     {
       "id": "game",
-      "label": "Games"
+      "label": "Games",
+      "icon": "gamepad-2"
     },
     {
       "id": "research",
-      "label": "Research"
+      "label": "Research",
+      "icon": "book-open"
     },
     {
       "id": "writing",
-      "label": "Writing and docs"
+      "label": "Writing and docs",
+      "icon": "pen-line"
     },
     {
       "id": "business",
-      "label": "Business"
+      "label": "Business",
+      "icon": "briefcase"
     }
   ],
   "identities": [

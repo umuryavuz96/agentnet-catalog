@@ -88,6 +88,88 @@ test("find: a registry name matches the address domain", () => {
   expect(selfRun("com.example/x", "https://{tenant}.example.com/mcp")).toBe(false);
 });
 
+// ---- curated.json ----
+import { checkCurated } from "./check.ts";
+
+const curated = (): any => ({
+  version: 1,
+  updated: "2026-12-12",
+  services: {
+    picks: [{ id: "linear", why: "Agents file and close issues where the team plans." }],
+    uses: [{ id: "track-work", label: "Track my team's work", about: "Issues and boards.", items: ["linear", "jira"] }],
+    sets: [{ id: "product", label: "Product team", about: "Plans and issues.", items: ["linear", "jira"] }],
+    goesWith: { linear: ["jira"] },
+  },
+  identities: { picks: [{ id: "debugger", why: "Starts from the error." }], uses: [], sets: [], goesWith: {} },
+});
+const known = { services: new Set(["linear", "jira"]), identities: new Set(["debugger"]) };
+const cmsgs = (doc: any) => checkCurated(doc, known).map((p) => `${p.where}: ${p.msg}`);
+
+test("curated: a good file has no errors", () => {
+  expect(cmsgs(curated())).toEqual([]);
+});
+
+test("curated: every id must exist in its own list", () => {
+  const d = curated();
+  d.services.picks.push({ id: "nobody", why: "A line." });
+  d.services.uses[0].items.push("debugger"); // an identity, not a service
+  d.services.goesWith.ghost = ["linear"];
+  d.identities.goesWith.debugger = ["linear"];
+  const m = cmsgs(d).join("\n");
+  expect(m).toContain("services.picks[1]: unknown service nobody");
+  expect(m).toContain("services.uses[0] track-work: unknown service debugger");
+  expect(m).toContain("services.goesWith.ghost: unknown service ghost");
+  expect(m).toContain("identities.goesWith.debugger: unknown identity linear");
+});
+
+test("curated: plain words of at most 90 characters (a why 56), no claims we did not measure", () => {
+  const d = curated();
+  d.services.picks[0].why = "x".repeat(91);
+  d.services.uses[0].about = "See https://example.com for more";
+  d.services.sets[0].about = "The most popular set";
+  d.services.sets[0].label = "Used by 10,000 teams";
+  d.identities.picks[0].why = "<b>bold</b>";
+  const m = cmsgs(d).join("\n");
+  expect(m).toContain("services.picks[0] linear: why must be one line of 1-56 characters");
+  expect(m).toContain("services.uses[0] track-work: about must be plain words");
+  expect(m).toContain("services.sets[0] product: about must not claim a measure");
+  expect(m).toContain("services.sets[0] product: label must not claim a measure");
+  expect(m).toContain("identities.picks[0] debugger: why must be plain words");
+});
+
+test("curated: a set needs two items, ids are unique, version 1", () => {
+  const d = curated();
+  d.version = 2;
+  d.services.sets[0].items = ["linear"];
+  d.services.uses.push({ ...d.services.uses[0] });
+  d.services.uses[0].items = ["linear", "linear"];
+  const m = cmsgs(d).join("\n");
+  expect(m).toContain("curated.json: version must be 1");
+  expect(m).toContain("services.sets[0] product: a set needs 2-8 items");
+  expect(m).toContain("services.uses[1] track-work: duplicate id");
+  expect(m).toContain("services.uses[0] track-work: linear is in the list twice");
+});
+
+test("curated: a kind may be left out", () => {
+  const d = curated();
+  delete d.identities;
+  expect(cmsgs(d)).toEqual([]);
+});
+
+test("a category icon is an icon name, and may be left out", () => {
+  const d: any = good();
+  d.categories[0].icon = "credit-card";
+  expect(msgs(d)).toEqual([]);
+  d.categories[0].icon = "<svg>";
+  expect(msgs(d).join()).toContain("icon of dev must be an icon name");
+});
+
+test("curated: a pick's line fits two lines of a card", () => {
+  const d = curated();
+  d.services.picks[0].why = "Agents file, update and close issues where your team already plans.";
+  expect(cmsgs(d).join("\n")).toContain("services.picks[0] linear");
+});
+
 const png = (w: number, h: number, extra = 0) => {
   const b = Buffer.alloc(33 + extra);
   Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]).copy(b);

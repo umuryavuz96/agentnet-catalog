@@ -5,6 +5,7 @@ A public list of things a person can add to agentnet: **services** (MCP servers 
 ```
 https://raw.githubusercontent.com/umuryavuz96/agentnet-catalog/main/services.json
 https://raw.githubusercontent.com/umuryavuz96/agentnet-catalog/main/identities.json
+https://raw.githubusercontent.com/umuryavuz96/agentnet-catalog/main/curated.json
 ```
 
 The list is no endorsement. An entry says only that the maker runs this server and that it answered on the day in `checked`. Use a service under its maker's terms.
@@ -19,6 +20,7 @@ Only servers with a web address that the maker of the service runs itself. Never
 | `label` | name, 1-40 characters |
 | `about` | one plain line, at most 90 characters, in our own words |
 | `category` | an `id` from `categories` |
+| `categories` | `{ "id", "label", "icon" }` at the top of the file: `icon` is a [Lucide](https://lucide.dev/icons) name, optional; a reader that does not know it draws its own |
 | `maker` | the domain of the company that runs the server |
 | `home` | a page of the maker that names the address |
 | `url` | the MCP address: https, streamable HTTP |
@@ -82,6 +84,19 @@ A service whose maker has no usable mark keeps no `icon` and gets a line under "
 
 Add the text as `identities/<id>.md`, unchanged apart from the front matter, and an entry in `identities.json` with the pinned `source`, `author`, `license` and `sha256`. Add the source's licence to `LICENSES/` when it is new. Read the whole text first. Run `bun check.ts`.
 
+## Picks, uses and sets: `curated.json`
+
+What agentnet shows a person who does not know what to search: hand-picked entries, things to get done, starter sets and what goes well together. One part per kind (`services`, `identities`); a part or a field may be left out.
+
+| Field | Meaning |
+|---|---|
+| `picks` | at most 12 of `{ "id", "why" }`: an entry we chose, and one line why. The page calls it a pick, never "popular" |
+| `uses` | at most 24 of `{ "id", "label", "about", "items" }`: a thing to get done ("Answer my mail") and 1-8 entries that do it |
+| `sets` | at most 24 of `{ "id", "label", "about", "items" }`: 2-8 entries that work well together, added one after the other |
+| `goesWith` | `{ "<id>": ["<id>", ...] }`: 1-8 entries that go well with one entry |
+
+Every id in a part exists in the list of that kind. `label` is at most 40 characters, `why` at most 56 (two lines of a card), `about` at most 90: one line of our own plain words, no address, no markup, and no number or "popular" that nobody measured. `bun check.ts` checks all of it. agentnet drops a bad part and keeps the rest; without the file it shows categories and the whole list.
+
 ## Ask for a removal
 
 Open an issue in this repository with the `id` and the reason. A maker can ask to remove or change its own entry or logo, and an author can ask to remove their text. We remove it in the next change.
@@ -90,7 +105,7 @@ Open an issue in this repository with the `id` and the reason. A maker can ask t
 
 ```
 bun test                        # unit tests of the checks
-bun check.ts                    # form of every file, ids, https, domains, logos, icons, hashes
+bun check.ts                    # form of every file, ids, https, domains, logos, icons, hashes, curated.json
 bun check.ts --live             # also one unsigned initialize per server, one request at a time per host
 bun check.ts --live --write     # also sets checked to today on every server that passed
 ```

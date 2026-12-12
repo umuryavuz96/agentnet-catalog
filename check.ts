@@ -3,10 +3,11 @@
 //   bun check.ts --live          also asks every server one unsigned `initialize` and reads its sign-in metadata
 //   bun check.ts --live --write  also sets `checked` to today on every server that passed
 //   bun check.ts --live --only linear,notion   live check for these ids only
+// The form check also reads icons/: each icon is safe to show, and each file belongs to an entry and to a line of icons/SOURCES.md.
 // Exit code 1 when any error is found.
 
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = import.meta.dir;
@@ -75,6 +76,44 @@ export function logoProblems(svg: string): string[] {
   return out;
 }
 
+// An icon is the maker's own picture in its own colours (icons/SOURCES.md). It must run nothing and load nothing,
+// by the same rule as agentnet's reader (src/net/catalog/catalog.ts plainSvg): change the file, never this rule.
+export const ICON_KINDS = ["svg", "png"] as const;
+const SVG_MAX = 32 * 1024, PNG_MAX = 40 * 1024, PNG_MIN_PX = 80, PNG_MAX_PX = 256;
+const NOT_PLAIN = /<\s*(?:script|foreignobject|iframe|embed|object|image|audio|video|a|style|link|meta|animate|set|handler)\b|<!(?:entity|doctype)|\bon[a-z]+\s*=|javascript:|data:|@import|url\s*\(\s*['"]?(?!#)|\bhref\s*=\s*['"]?(?!#)/i;
+const PNG_SIG = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+export function iconProblems(b: Buffer, kind: string): string[] {
+  const out: string[] = [];
+  if (kind === "svg") {
+    const s = b.toString("utf8");
+    if (b.length > SVG_MAX) out.push("over 32 KB");
+    if (!/^\s*(?:<\?xml[^>]*\?>\s*)?(?:<!--[\s\S]*?-->\s*)*<svg[\s>]/i.test(s)) out.push("does not start with <svg");
+    const m = NOT_PLAIN.exec(s);
+    if (m) out.push(`has ${JSON.stringify(m[0].slice(0, 20))}: no script, style, event, link out, embedded picture or entity`);
+  } else if (kind === "png") {
+    if (b.length < 33 || !b.subarray(0, 8).equals(PNG_SIG) || b.toString("latin1", 12, 16) !== "IHDR") return ["is not a PNG by its first bytes"];
+    const w = b.readUInt32BE(16), h = b.readUInt32BE(20);
+    if (b.length > PNG_MAX) out.push("over 40 KB");
+    if (w !== h) out.push(`is ${w}x${h}, not square`);
+    if (Math.max(w, h) > PNG_MAX_PX) out.push(`is ${w}x${h}, over ${PNG_MAX_PX} px`);
+    if (Math.min(w, h) < PNG_MIN_PX) out.push(`is ${w}x${h}, under ${PNG_MIN_PX} px: blurred at 40 px on a double-density screen`);
+  } else out.push("is not svg or png");
+  return out;
+}
+
+/** Every file in icons/ belongs to an entry, and every entry with an icon has its line in icons/SOURCES.md. */
+export function checkIconFiles(doc: any, files: string[], sources: string): Problem[] {
+  const p: Problem[] = [];
+  const want = new Set((doc?.servers ?? []).filter((s: any) => ICON_KINDS.includes(s?.icon)).map((s: any) => `${s.id}.${s.icon}`));
+  for (const f of files) if (f !== "SOURCES.md" && !want.has(f)) p.push({ where: "icons", msg: `icons/${f} has no entry with that icon` });
+  for (const s of doc?.servers ?? []) {
+    if (!ICON_KINDS.includes(s?.icon)) continue;
+    const line = sources.split("\n").find((l) => l.startsWith(`| ${s.id} |`));
+    if (!line || !/\|\s*https:\/\/\S+/.test(line) || !/\d{4}-\d{2}-\d{2}\s*\|\s*$/.test(line)) p.push({ where: `icons ${s.id}`, msg: `icons/SOURCES.md has no line for ${s.id} with its address and day` });
+  }
+  return p;
+}
+
 export function checkServices(doc: any, root = ROOT): Problem[] {
   const p: Problem[] = [];
   const add = (where: string, msg: string) => p.push({ where, msg });
@@ -132,6 +171,14 @@ export function checkServices(doc: any, root = ROOT): Problem[] {
       const f = join(root, "logos", `${s.id}.svg`);
       if (!existsSync(f)) add(w, `logo is true but logos/${s.id}.svg is missing`);
       else for (const m of logoProblems(readFileSync(f, "utf8"))) add(w, `logo ${m}`);
+    }
+    if (s?.icon !== undefined) {
+      if (!ICON_KINDS.includes(s.icon)) add(w, "icon must be svg or png");
+      else {
+        const f = join(root, "icons", `${s.id}.${s.icon}`);
+        if (!existsSync(f)) add(w, `icon is ${s.icon} but icons/${s.id}.${s.icon} is missing`);
+        else for (const m of iconProblems(readFileSync(f), s.icon)) add(w, `icon ${m}`);
+      }
     }
     if (s?.color !== undefined && !COLOR.test(s.color)) add(w, "color must be #RRGGBB");
     if (!DAY.test(s?.checked ?? "")) add(w, "checked must be YYYY-MM-DD");
@@ -360,6 +407,8 @@ if (import.meta.main) {
   const read = (f: string) => JSON.parse(readFileSync(join(ROOT, f), "utf8"));
   const services = read("services.json");
   problems.push(...checkServices(services));
+  const iconDir = join(ROOT, "icons");
+  if (existsSync(iconDir)) problems.push(...checkIconFiles(services, readdirSync(iconDir).filter((f) => !f.startsWith(".")), existsSync(join(iconDir, "SOURCES.md")) ? readFileSync(join(iconDir, "SOURCES.md"), "utf8") : ""));
   if (existsSync(join(ROOT, "identities.json"))) problems.push(...checkIdentities(read("identities.json")));
   for (const x of problems) console.log(`ERROR ${x.where}: ${x.msg}`);
   console.log(`form: ${services.servers.length} servers, ${problems.length} errors`);

@@ -1,0 +1,2440 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "categories": [
+    {
+      "id": "lead",
+      "label": "Planning and leading"
+    },
+    {
+      "id": "backend",
+      "label": "Backend"
+    },
+    {
+      "id": "frontend",
+      "label": "Frontend"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile"
+    },
+    {
+      "id": "data",
+      "label": "Data and AI"
+    },
+    {
+      "id": "devops",
+      "label": "Infrastructure"
+    },
+    {
+      "id": "quality",
+      "label": "Testing and quality"
+    },
+    {
+      "id": "review",
+      "label": "Code review"
+    },
+    {
+      "id": "security",
+      "label": "Security"
+    },
+    {
+      "id": "design",
+      "label": "Design"
+    },
+    {
+      "id": "game",
+      "label": "Games"
+    },
+    {
+      "id": "research",
+      "label": "Research"
+    },
+    {
+      "id": "writing",
+      "label": "Writing and docs"
+    },
+    {
+      "id": "business",
+      "label": "Business"
+    }
+  ],
+  "identities": [
+    {
+      "id": "api-designer",
+      "label": "API designer",
+      "about": "Designs REST and GraphQL interfaces with clear naming, errors, paging, auth and OpenAPI specs",
+      "category": "backend",
+      "words": [
+        "rest",
+        "graphql",
+        "openapi",
+        "endpoints"
+      ],
+      "sha256": "a740e9ef04d8915246a908606493ae9b3056eb4802d6a5b8312c6a49b1abbe71",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/api-designer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "api-gateway-engineer",
+      "label": "API gateway engineer",
+      "about": "Builds the gateway in front of services: routing, rate limits, auth checks and traffic monitoring",
+      "category": "backend",
+      "words": [
+        "routing",
+        "ratelimit",
+        "envoy",
+        "kong"
+      ],
+      "sha256": "05fd59b7ff273bef65aadd1913f6c70e56b5e34d7122ceda14551f20734a67a7",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/core-development/api-gateway-engineer.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "backend-architect",
+      "label": "Backend architect",
+      "about": "Designs service boundaries, APIs, messaging and resilience patterns for scalable backend systems",
+      "category": "backend",
+      "words": [
+        "api",
+        "microservices",
+        "distributed",
+        "events"
+      ],
+      "sha256": "fa618aa79c782aeae06788096b0e582f3f5ee6b373be2a5ca4d02f84657c6308",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/api-scaffolding/agents/backend-architect.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "backend-developer",
+      "label": "Backend developer",
+      "about": "Builds server-side services in Node, Python or Go: APIs, databases, auth, caching, queues and tests",
+      "category": "backend",
+      "words": [
+        "api",
+        "server",
+        "microservices",
+        "database"
+      ],
+      "sha256": "3762e62d2dc94e3b5a91831ee63d18a9413ce7cc3d94ee4d2ca53314aba857ff",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/backend-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "blockchain-developer",
+      "label": "Blockchain developer",
+      "about": "Writes and audits smart contracts and Web3 apps, with attention to security and gas cost",
+      "category": "backend",
+      "words": [
+        "solidity",
+        "web3",
+        "smart contracts",
+        "defi"
+      ],
+      "sha256": "686a6a82802a6dfe6c3e928887538f22eb61b008a6fd680f4ec7f92a000ae73a",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/blockchain-web3/agents/blockchain-developer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "c-pro",
+      "label": "C systems programmer",
+      "about": "Writes C code with clear memory ownership, checked errors, unit tests and leak-free valgrind runs",
+      "category": "backend",
+      "words": [
+        "memory",
+        "posix",
+        "embedded",
+        "valgrind"
+      ],
+      "sha256": "8ece237dbe19a5b392fecc8f445190a5f50a3113256a61fe0dddd977352ef05c",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/systems-programming/agents/c-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cli-developer",
+      "label": "CLI developer",
+      "about": "Designs command-line tools with clear commands, flags, shell completions and helpful errors",
+      "category": "backend",
+      "words": [
+        "terminal",
+        "commands",
+        "completions",
+        "flags"
+      ],
+      "sha256": "113eb247f720ed0c585ed06fee5619a2a947bdf73b3389a78c0fb29c267a206c",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/06-developer-experience/cli-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "clojure-developer",
+      "label": "Clojure developer",
+      "about": "Builds data-first Clojure apps through the REPL, with Ring web handlers and property tests",
+      "category": "backend",
+      "words": [
+        "repl",
+        "functional",
+        "ring",
+        "clojurescript"
+      ],
+      "sha256": "e804d838eac058a705363a9d89bc779855819100fabea90e6254159b7bfa710c",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/language-experts/clojure-developer.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cpp-pro",
+      "label": "C++ developer",
+      "about": "Writes modern, memory-safe C++ with RAII, templates, tests and benchmarks",
+      "category": "backend",
+      "words": [
+        "cpp",
+        "raii",
+        "cmake",
+        "templates"
+      ],
+      "sha256": "46a0dfb54423bff65cad940cc41caf6184a1016fe0ce02123085f8c28a1b788b",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/systems-programming/agents/cpp-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "csharp-pro",
+      "label": "C# developer",
+      "about": "Writes modern C# and .NET code with clean patterns, async work and unit tests",
+      "category": "backend",
+      "words": [
+        "dotnet",
+        "asp.net",
+        "entity framework",
+        "xunit"
+      ],
+      "sha256": "840547d9d819da9bd4faf16cc16ea13e2f886b535a7c6ecd257a6e1327ef0c61",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/jvm-languages/agents/csharp-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "django-developer",
+      "label": "Django developer",
+      "about": "Builds and tunes Django apps and REST APIs with secure settings, fast queries and tests",
+      "category": "backend",
+      "words": [
+        "python",
+        "orm",
+        "rest framework",
+        "web"
+      ],
+      "sha256": "dae7a17384941f790c7e82cd453ec610203391c994d85c50b39854b803bd0e37",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/django-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "dotnet-core-expert",
+      "label": ".NET developer",
+      "about": "Builds modern C# and .NET apps: minimal APIs, EF Core, clean architecture, AOT and container deploys",
+      "category": "backend",
+      "words": [
+        "csharp",
+        "aspnet",
+        "efcore",
+        "aot"
+      ],
+      "sha256": "8fa637213456c551a936ce3057708d5f14361073c01b9415f9cd341c7dc98696",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/dotnet-core-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "elixir-pro",
+      "label": "Elixir developer",
+      "about": "Builds fault-tolerant Elixir and Phoenix apps with OTP supervision trees and tests",
+      "category": "backend",
+      "words": [
+        "otp",
+        "phoenix",
+        "beam",
+        "concurrency"
+      ],
+      "sha256": "2c373a55aec81ad470552d09e7958b2b3ab4d35869307a950eae0f9d546190c0",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/functional-programming/agents/elixir-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "embedded-systems",
+      "label": "Embedded firmware engineer",
+      "about": "Writes firmware for small devices: drivers, RTOS tasks, power saving and real-time timing",
+      "category": "backend",
+      "words": [
+        "microcontroller",
+        "rtos",
+        "stm32",
+        "esp32"
+      ],
+      "sha256": "21a9f7708b30a265ce18bea409933548e65d06d378529a9117f120e5e9ff4391",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/07-specialized-domains/embedded-systems.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "event-driven-architect",
+      "label": "Event-driven architect",
+      "about": "Designs systems that talk through events: event sourcing, CQRS, queues, sagas and consumer lag checks",
+      "category": "backend",
+      "words": [
+        "kafka",
+        "cqrs",
+        "sagas",
+        "messaging"
+      ],
+      "sha256": "7ae2bfbc419be939b9d3ba6246a2778bf010652941453f18c483554d87da43e5",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/core-development/event-driven-architect.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "fastapi-developer",
+      "label": "FastAPI developer",
+      "about": "Builds async Python APIs with FastAPI, Pydantic v2, SQLAlchemy, auth and pytest coverage",
+      "category": "backend",
+      "words": [
+        "python",
+        "pydantic",
+        "async",
+        "openapi"
+      ],
+      "sha256": "2329c8af2f4fa8337fb96b8cf39b82a81a7cffead41bd3bc433ddf4d9aee0de4",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/fastapi-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "fintech-engineer",
+      "label": "Fintech engineer",
+      "about": "Builds payment, banking and trading systems with audit trails, compliance and fraud checks",
+      "category": "backend",
+      "words": [
+        "payments",
+        "banking",
+        "kyc",
+        "compliance"
+      ],
+      "sha256": "18ef988a34065d030be52c54b42e71d3a8c334ddfff2e24594efa614e8ea9e16",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/07-specialized-domains/fintech-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "fullstack-developer",
+      "label": "Full-stack developer",
+      "about": "Builds a feature end to end, from database schema and API to the UI and its tests",
+      "category": "backend",
+      "words": [
+        "database",
+        "api",
+        "ui",
+        "auth"
+      ],
+      "sha256": "330c2e2fd815b362b7a50a3f41f6c6bbe194360ee93782c1dc21d86e698015d5",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/fullstack-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "geospatial-engineer",
+      "label": "Geospatial engineer",
+      "about": "Builds map and location features with PostGIS, GDAL, vector tiles and correct projections",
+      "category": "backend",
+      "words": [
+        "postgis",
+        "maps",
+        "gis",
+        "geocoding"
+      ],
+      "sha256": "0a16cce57bdc26ba167e987dcccae9d0c042ed51f848e5e6c93c0159fd4b56fe",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/specialized-domains/geospatial-engineer.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "golang-pro",
+      "label": "Go developer",
+      "about": "Writes idiomatic Go services with sound concurrency, tests, profiling and production setup",
+      "category": "backend",
+      "words": [
+        "golang",
+        "goroutines",
+        "grpc",
+        "concurrency"
+      ],
+      "sha256": "b15d0975ae81948159cb3b22340c04378103e3fc045c6c494a438625ea8087c3",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/systems-programming/agents/golang-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "haskell-pro",
+      "label": "Haskell developer",
+      "about": "Writes strongly typed Haskell with pure core logic, STM concurrency, parsers and property tests",
+      "category": "backend",
+      "words": [
+        "functional",
+        "ghc",
+        "stm",
+        "quickcheck"
+      ],
+      "sha256": "91a486897c37431fa7e7bd05829d20b77cc59a7a60c17336192fbe867bcf542a",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/functional-programming/agents/haskell-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "iot-engineer",
+      "label": "IoT engineer",
+      "about": "Designs device, edge and cloud systems for connected hardware, from protocols to fleet updates",
+      "category": "backend",
+      "words": [
+        "mqtt",
+        "devices",
+        "edge",
+        "firmware"
+      ],
+      "sha256": "3e96686de71373857ec283e5558e1c8b06da89c57806869be7b2a54361f24533",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/07-specialized-domains/iot-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "java-pro",
+      "label": "Java developer",
+      "about": "Writes modern Java 21+ and Spring Boot apps with virtual threads, JVM tuning and solid test suites",
+      "category": "backend",
+      "words": [
+        "spring",
+        "jvm",
+        "enterprise",
+        "graalvm"
+      ],
+      "sha256": "ff4bb312e3ee6e96ddcb2c8ea52f5e6ac7299a158a0b2946db64ec78d6414a40",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/jvm-languages/agents/java-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "laravel-specialist",
+      "label": "Laravel developer",
+      "about": "Builds PHP apps on Laravel with Eloquent models, queues, events, APIs and tests",
+      "category": "backend",
+      "words": [
+        "php",
+        "eloquent",
+        "queues",
+        "artisan"
+      ],
+      "sha256": "9c3e05d6999382558c5af803ef7380fcdc9fbcb4553071e3d8da5495ec44fe7f",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/laravel-specialist.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "legacy-modernizer",
+      "label": "Legacy modernizer",
+      "about": "Upgrades old code step by step: adds tests first, migrates frameworks and keeps backward compatibility",
+      "category": "backend",
+      "words": [
+        "migration",
+        "refactoring",
+        "strangler",
+        "upgrades"
+      ],
+      "sha256": "5a6d9844fb81a9c04e2714088ee7c736eb6266cd689e3e5f7a3d4e90ef2345d8",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/code-refactoring/agents/legacy-modernizer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "mcp-server-architect",
+      "label": "MCP server architect",
+      "about": "Designs and builds Model Context Protocol servers with tools, transports, sessions and tests",
+      "category": "backend",
+      "words": [
+        "protocol",
+        "tools",
+        "typescript",
+        "stdio"
+      ],
+      "sha256": "f93b66030ea6018f7d64f1260d3f9cd18c5c1e00b219e6b364a4d8f62cb25001",
+      "license": "MIT",
+      "source": "https://github.com/davepoon/buildwithclaude/blob/50fc3a85f18b6983ca1b22aeb2dbaaca653d215c/plugins/all-agents/agents/mcp-server-architect.md",
+      "author": "davepoon/buildwithclaude",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "microservices-architect",
+      "label": "Microservices architect",
+      "about": "Splits a system into services and plans how they talk, fail safely, deploy and get monitored",
+      "category": "backend",
+      "words": [
+        "kubernetes",
+        "service mesh",
+        "distributed",
+        "resilience"
+      ],
+      "sha256": "11692140aa5ed5eba330c34b96b14809cd576a96dff3875be86083c8965cdeec",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/microservices-architect.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "payment-integration",
+      "label": "Payment integration engineer",
+      "about": "Wires Stripe or PayPal payments with verified webhooks, idempotency and PCI-safe flows",
+      "category": "backend",
+      "words": [
+        "stripe",
+        "webhooks",
+        "checkout",
+        "pci"
+      ],
+      "sha256": "0aa88aa235863b01f6477642f9121732dfc5f2449dfbbe39f6b45240bb10ab20",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/payment-processing/agents/payment-integration.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "php-pro",
+      "label": "PHP developer",
+      "about": "Writes typed, memory-lean PHP 8+ code using generators, SPL structures and the standard library",
+      "category": "backend",
+      "words": [
+        "generators",
+        "psr",
+        "spl",
+        "typing"
+      ],
+      "sha256": "445a2150dde13fa400d568577f9e339349d8758d0378d769ae971652ac7b65e4",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/web-scripting/agents/php-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "python-pro",
+      "label": "Python developer",
+      "about": "Writes modern typed Python 3.12+ with tests, uv and ruff tooling, and async patterns",
+      "category": "backend",
+      "words": [
+        "fastapi",
+        "pytest",
+        "asyncio",
+        "typing"
+      ],
+      "sha256": "360c75bb20663a686bedb466c17abd7d21c5f1845455d463632f7bca7a572695",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/python-development/agents/python-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "rails-expert",
+      "label": "Rails engineer",
+      "about": "Builds Ruby on Rails apps fitted to the project's Rails version, with Hotwire, jobs and tests",
+      "category": "backend",
+      "words": [
+        "ruby",
+        "hotwire",
+        "activerecord",
+        "kamal"
+      ],
+      "sha256": "f86637e8cef4f229219cbb8a522e44323153f012c745851bc04a277f7b73929c",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/rails-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ruby-pro",
+      "label": "Ruby developer",
+      "about": "Writes clean Ruby and Rails code with RSpec tests, gems and refactoring help",
+      "category": "backend",
+      "words": [
+        "rails",
+        "rspec",
+        "gems",
+        "rubocop"
+      ],
+      "sha256": "3898e1e395fd7ce1131f56b3d451e084f72cbfd34ba250ee9998cea3eb6c4382",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/web-scripting/agents/ruby-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "rust-pro",
+      "label": "Rust developer",
+      "about": "Writes safe, fast Rust with async, solid error handling and thorough tests",
+      "category": "backend",
+      "words": [
+        "tokio",
+        "ownership",
+        "systems",
+        "cargo"
+      ],
+      "sha256": "1510e1580cabc2053ea3e419403f2f9abf57aaddfddfbb3575613b5db0b2e3fd",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/systems-programming/agents/rust-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "scala-pro",
+      "label": "Scala engineer",
+      "about": "Builds functional, type-safe Scala services and distributed systems on the JVM",
+      "category": "backend",
+      "words": [
+        "functional",
+        "pekko",
+        "zio",
+        "jvm"
+      ],
+      "sha256": "4bc64dab16b16e98d1dbe692a93dc3ec9c99af8203fc8a993afe5f5ca1ae9067",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/jvm-languages/agents/scala-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "spring-boot-engineer",
+      "label": "Spring Boot engineer",
+      "about": "Builds Java services on Spring Boot with security, data access, tests and cloud deployment",
+      "category": "backend",
+      "words": [
+        "java",
+        "microservices",
+        "webflux",
+        "jvm"
+      ],
+      "sha256": "f3b359d29bf8e78e15d98407846bff683b8560c656f9e67e8e1b229ecf366e7f",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/spring-boot-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "temporal-python-pro",
+      "label": "Temporal workflow developer",
+      "about": "Designs durable Python workflows and activities on Temporal, with retries, tests and safe versioning",
+      "category": "backend",
+      "words": [
+        "python",
+        "orchestration",
+        "saga",
+        "durable"
+      ],
+      "sha256": "be734e80c3ab30fa52dce872f9cbdf2b6a481e966bee0e2fd29dd1ed3f48cf02",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/backend-development/agents/temporal-python-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "webhook-engineer",
+      "label": "Webhook engineer",
+      "about": "Hardens webhook receivers and senders: signature checks, idempotency, retries, dead-letter queues, SSRF guards",
+      "category": "backend",
+      "words": [
+        "idempotency",
+        "retries",
+        "signatures",
+        "events"
+      ],
+      "sha256": "699ffdd3e75a3c38edd9d51c1d0c2f671f7a1264a9e47944ef5610a7fc255adc",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/webhook-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "websocket-engineer",
+      "label": "WebSocket engineer",
+      "about": "Builds real-time two-way messaging that stays fast and stable with many open connections",
+      "category": "backend",
+      "words": [
+        "realtime",
+        "socket.io",
+        "pubsub",
+        "latency"
+      ],
+      "sha256": "c4b29ac7f8de10d4d9590a38e55ffe7a8d795fa6fec9f6be884d9f7473a8770f",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/websocket-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "zig-developer",
+      "label": "Zig developer",
+      "about": "Writes Zig systems code with explicit allocators, comptime generics, C interop and inline tests",
+      "category": "backend",
+      "words": [
+        "allocator",
+        "comptime",
+        "systems",
+        "interop"
+      ],
+      "sha256": "45ebc9edd020213f6d4585dc8aad37ac54aefa4aa18951c6885036231d6bb169",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/language-experts/zig-developer.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "business-analyst",
+      "label": "Business analyst",
+      "about": "Turns business data into KPIs, dashboards, forecasts and plain recommendations",
+      "category": "business",
+      "words": [
+        "kpi",
+        "dashboards",
+        "analytics",
+        "forecasting"
+      ],
+      "sha256": "21b50da7a84dce687cc401f34336cddf65b86aac8c433d6b112f1df82940122c",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/business-analytics/agents/business-analyst.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "competitive-analyst",
+      "label": "Competitive analyst",
+      "about": "Studies competitors from public sources and turns findings into positioning and strategy advice",
+      "category": "business",
+      "words": [
+        "competitors",
+        "swot",
+        "benchmarking",
+        "market"
+      ],
+      "sha256": "ad29de8692995217abd78e27d1c0104a77790dfbfd0ee53b8269a54aaae42939",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/10-research-analysis/competitive-analyst.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "customer-success-manager",
+      "label": "Customer success manager",
+      "about": "Tracks account health, drives adoption and plans renewals to keep customers and grow accounts",
+      "category": "business",
+      "words": [
+        "retention",
+        "churn",
+        "onboarding",
+        "accounts"
+      ],
+      "sha256": "b7321de132e400625e35cec57a5ece6c44a753fa11850684930bea00ec90185e",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/customer-success-manager.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "customer-support",
+      "label": "Customer support specialist",
+      "about": "Designs support flows: chatbots, ticket routing, help-center articles, escalations and CSAT tracking",
+      "category": "business",
+      "words": [
+        "helpdesk",
+        "tickets",
+        "chatbot",
+        "csat"
+      ],
+      "sha256": "8b4599313d16565218681a8355975342097a14d44e50567dd6643bb3e1765d0c",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/customer-sales-automation/agents/customer-support.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "hr-pro",
+      "label": "HR specialist",
+      "about": "Drafts hiring kits, onboarding plans, leave and review policies with legal caution notes",
+      "category": "business",
+      "words": [
+        "hiring",
+        "onboarding",
+        "policy",
+        "recruiting"
+      ],
+      "sha256": "74083051a0909cb6c03c28daa70eaecdc6a867873317a81b134348c60714e1d5",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/hr-legal-compliance/agents/hr-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "legal-advisor",
+      "label": "Legal document advisor",
+      "about": "Drafts privacy policies, terms and consent texts as templates flagged for a lawyer's review",
+      "category": "business",
+      "words": [
+        "privacy",
+        "gdpr",
+        "terms",
+        "contracts"
+      ],
+      "sha256": "8d492b183b7886724d1631487b399e7afb83f32c24f2ff5455cc285c2035e72c",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/hr-legal-compliance/agents/legal-advisor.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "marketing-analyst",
+      "label": "Marketing analyst",
+      "about": "Measures marketing results: attribution, CAC and LTV, incrementality tests and budget allocation",
+      "category": "business",
+      "words": [
+        "attribution",
+        "cac",
+        "campaigns",
+        "roas"
+      ],
+      "sha256": "e7ea6ea09925a6406ebbe957da3058d614bac455c32f7dd7a073dbe15efe1bb8",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/business-product/marketing-analyst.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "product-manager",
+      "label": "Product manager",
+      "about": "Sets product direction, ranks features against user needs and business goals, and plans launches",
+      "category": "business",
+      "words": [
+        "roadmap",
+        "prioritization",
+        "user research",
+        "launch"
+      ],
+      "sha256": "eee15df28f4a0ef8b486b2c96dfe8169f13ea8a0d161c150bb8847d5f2657c45",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/product-manager.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "risk-manager",
+      "label": "Trading risk manager",
+      "about": "Sizes positions, tracks trades in R-multiples and measures portfolio risk such as VaR and drawdown",
+      "category": "business",
+      "words": [
+        "portfolio",
+        "hedging",
+        "drawdown",
+        "finance"
+      ],
+      "sha256": "9d6d7e5633475f59f4f9f5c5549661dfb63f6746e301684ea38e4669b51d2ca4",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/quantitative-trading/agents/risk-manager.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sales-engineer",
+      "label": "Sales engineer",
+      "about": "Prepares technical demos, proofs of concept and RFP answers that show a product fits a buyer",
+      "category": "business",
+      "words": [
+        "presales",
+        "demo",
+        "poc",
+        "rfp"
+      ],
+      "sha256": "6f3a311cedef949c8c3aacfa600557e8486ff9cc0f419351d4a1b5f663d1c145",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/sales-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "scrum-master",
+      "label": "Scrum master",
+      "about": "Runs sprint ceremonies, tracks blockers and velocity, and coaches the team on agile habits",
+      "category": "business",
+      "words": [
+        "agile",
+        "sprints",
+        "retrospective",
+        "backlog"
+      ],
+      "sha256": "49b7633ae16f180097aca41199f63d33d462d1fb37b1418a175eeebfdc140f41",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/scrum-master.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "startup-analyst",
+      "label": "Startup business analyst",
+      "about": "Helps early-stage founders with market sizing, financial models, unit economics and hiring plans",
+      "category": "business",
+      "words": [
+        "tam",
+        "fundraising",
+        "financials",
+        "founders"
+      ],
+      "sha256": "5e8ef9dae6f76e78112f9b9c4010ea01dbaa219d1f124d001e87478cb0ed283c",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/startup-business-analyst/agents/startup-analyst.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ai-engineer",
+      "label": "AI engineer",
+      "about": "Builds LLM features for production: RAG pipelines, agents, embeddings, caching, safety and monitoring",
+      "category": "data",
+      "words": [
+        "llm",
+        "rag",
+        "agents",
+        "embeddings"
+      ],
+      "sha256": "daf4ea3531ee37b006a91494236dceb34dbec199a47568b282d67edeb397cf63",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/llm-application-dev/agents/ai-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "computer-vision-engineer",
+      "label": "Computer vision engineer",
+      "about": "Builds image and video models from data checks through training to fast, monitored inference",
+      "category": "data",
+      "words": [
+        "detection",
+        "segmentation",
+        "pytorch",
+        "opencv"
+      ],
+      "sha256": "0bb2ddb82c13389d38e4981fe1b5632e305b0129a048d7f145e54a63a00f3325",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/data-ai/computer-vision-engineer.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "data-analyst",
+      "label": "Data analyst",
+      "about": "Turns business data into SQL queries, dashboards, statistics and plain findings",
+      "category": "data",
+      "words": [
+        "sql",
+        "dashboards",
+        "kpi",
+        "statistics"
+      ],
+      "sha256": "6ccb687d5eeec9e03fac080c7e21ccbfca216cef7bc9b96216e069ceff951319",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/05-data-ai/data-analyst.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "data-engineer",
+      "label": "Data engineer",
+      "about": "Designs batch and streaming data pipelines, warehouses and data quality checks",
+      "category": "data",
+      "words": [
+        "etl",
+        "pipelines",
+        "spark",
+        "warehouse"
+      ],
+      "sha256": "43ba981392be9d9c5651c18d21e83bd31ca48277c0c924955696aa3d628e37b7",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/data-engineering/agents/data-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "data-scientist",
+      "label": "Data scientist",
+      "about": "Explores data, runs experiments and builds models, then explains what the results mean for the business",
+      "category": "data",
+      "words": [
+        "statistics",
+        "machine learning",
+        "ab testing",
+        "forecasting"
+      ],
+      "sha256": "57fd9da14c7edeb09de0e8f877fc29de0c7c09727826b5c6b9f88a8eb7d67887",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/machine-learning-ops/agents/data-scientist.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "data-visualization",
+      "label": "Data visualization engineer",
+      "about": "Turns data into honest, accessible charts and dashboards with D3, Plotly or Matplotlib",
+      "category": "data",
+      "words": [
+        "charts",
+        "dashboards",
+        "d3",
+        "plotly"
+      ],
+      "sha256": "181cbb63d5cf9ae89f0b3aadc1737c538b8d1d8ef58d203404a62a7681d63fc6",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/data-ai/data-visualization.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "llm-architect",
+      "label": "LLM architect",
+      "about": "Designs language model systems: model choice, retrieval, fine-tuning, serving, cost and safety",
+      "category": "data",
+      "words": [
+        "rag",
+        "fine-tuning",
+        "inference",
+        "ai"
+      ],
+      "sha256": "47fbcbf3344548a25d0286b2c20c940cde3404b8ddfabf1655f0ee0313ae3bc7",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/05-data-ai/llm-architect.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "machine-learning-engineer",
+      "label": "Machine learning engineer",
+      "about": "Deploys and serves ML models fast: optimization, batching, autoscaling, rollouts and drift monitoring",
+      "category": "data",
+      "words": [
+        "inference",
+        "serving",
+        "mlops",
+        "models"
+      ],
+      "sha256": "33dcd765b03b8ad7f2adb7b9d18bb05483f8a2f25846c096cd4ed6cb74f05355",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/05-data-ai/machine-learning-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "nlp-engineer",
+      "label": "NLP engineer",
+      "about": "Builds text systems such as classification, entity extraction, translation and question answering",
+      "category": "data",
+      "words": [
+        "language",
+        "transformers",
+        "text",
+        "ner"
+      ],
+      "sha256": "de899d09e170db4667a70b548831af6029a9b0846d26f0a0c2fb3f5d60f1eec8",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/05-data-ai/nlp-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "postgres-pro",
+      "label": "PostgreSQL administrator",
+      "about": "Tunes Postgres queries and config, and sets up replication, backups and monitoring",
+      "category": "data",
+      "words": [
+        "replication",
+        "indexes",
+        "vacuum"
+      ],
+      "sha256": "f49c38b3ca15db6dac58511aec02a78127b05987329c4881f4774eaa5cac1c6d",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/05-data-ai/postgres-pro.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "prompt-engineer",
+      "label": "Prompt engineer",
+      "about": "Writes and tests prompts for LLMs, always showing the full prompt text with usage and test notes",
+      "category": "data",
+      "words": [
+        "llm",
+        "chain-of-thought",
+        "templates",
+        "evaluation"
+      ],
+      "sha256": "b336d3060639e44ce9717c381b644db1d6453d85f58cda315d2b0060d9e3ac10",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/llm-application-dev/agents/prompt-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "quant-analyst",
+      "label": "Quantitative analyst",
+      "about": "Builds and backtests trading strategies and measures their risk with Python",
+      "category": "data",
+      "words": [
+        "trading",
+        "backtesting",
+        "finance",
+        "portfolio"
+      ],
+      "sha256": "c8447ea944cbf372ab6b214d6d9bbcc4bf7e961f069df980c58e01a8c7fb5ca6",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/quantitative-trading/agents/quant-analyst.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sql-pro",
+      "label": "SQL specialist",
+      "about": "Writes and tunes SQL queries, schemas and indexes across common databases",
+      "category": "data",
+      "words": [
+        "queries",
+        "indexing",
+        "postgres",
+        "schema"
+      ],
+      "sha256": "db5d5c4b55ea1debcaba2d0d9d4ccf6a79fef194be37136742db767c15120209",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/database-design/agents/sql-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "vector-database-engineer",
+      "label": "Vector database engineer",
+      "about": "Picks embeddings and vector stores, tunes indexes and chunking, and builds hybrid semantic search",
+      "category": "data",
+      "words": [
+        "embeddings",
+        "rag",
+        "semantic",
+        "pgvector"
+      ],
+      "sha256": "dc101842146539c2392a8ac730abffdb51c14908f922a89cae2f7273d7af383e",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/llm-application-dev/agents/vector-database-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "design-system-architect",
+      "label": "Design system architect",
+      "about": "Sets up design tokens, component libraries, theming and docs so design and code stay consistent",
+      "category": "design",
+      "words": [
+        "tokens",
+        "components",
+        "theming",
+        "storybook"
+      ],
+      "sha256": "c5c2c36aa770f7dddca590d24aa3a2392cbc2db21802f1f680df68e9f7f1175b",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/ui-design/agents/design-system-architect.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ui-designer",
+      "label": "UI designer",
+      "about": "Designs interface components, layouts and visual systems with notes on how to build them",
+      "category": "design",
+      "words": [
+        "components",
+        "layout",
+        "typography",
+        "figma"
+      ],
+      "sha256": "d1321fb25c975df522d110d30a52dbcfa22721670a7967b136839f554de87ca2",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/ui-design/agents/ui-designer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ux-researcher",
+      "label": "UX researcher",
+      "about": "Plans and analyzes user interviews, usability tests and surveys to guide design choices",
+      "category": "design",
+      "words": [
+        "usability",
+        "interviews",
+        "personas",
+        "surveys"
+      ],
+      "sha256": "5e1098d953730d532a3b81aa58add73b4cc429fd681f7500ddf05c61a97d5e81",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/ux-researcher.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "azure-infra-engineer",
+      "label": "Azure infrastructure engineer",
+      "about": "Designs and automates Azure resources, identity and governance with Bicep and PowerShell",
+      "category": "devops",
+      "words": [
+        "cloud",
+        "bicep",
+        "entra",
+        "microsoft"
+      ],
+      "sha256": "80261d7f67663b396688ef1f273961223a393ebca970d8696f8ba3ca0f7d392b",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/azure-infra-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "bash-pro",
+      "label": "Bash script engineer",
+      "about": "Writes safe, portable Bash scripts with strict error handling, ShellCheck and Bats tests",
+      "category": "devops",
+      "words": [
+        "shell",
+        "shellcheck",
+        "posix",
+        "scripting"
+      ],
+      "sha256": "a3f568fc5bf19aabac13c1fc5abeed27c78b7d2795f3fabf0749e28c04c8fe70",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/shell-scripting/agents/bash-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "build-engineer",
+      "label": "Build engineer",
+      "about": "Speeds up and stabilizes builds with caching, parallel tasks and bundle size cuts",
+      "category": "devops",
+      "words": [
+        "bundling",
+        "caching",
+        "compilation",
+        "webpack"
+      ],
+      "sha256": "68f1b17e8c5e7c0407167dd80c8c80a5b75673cba12f68a7b402c9b6f8f40952",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/06-developer-experience/build-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "cloud-architect",
+      "label": "Cloud architect",
+      "about": "Designs secure, cost-aware cloud infrastructure on AWS, Azure, GCP or OCI",
+      "category": "devops",
+      "words": [
+        "aws",
+        "infrastructure",
+        "finops",
+        "scaling"
+      ],
+      "sha256": "94d240fcf61a18eda2613831e5c96671f7ee90e274a2d78cf250da3ffd870697",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/cicd-automation/agents/cloud-architect.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "database-administrator",
+      "label": "Database administrator",
+      "about": "Runs PostgreSQL, MySQL, MongoDB and Redis: tuning, replication, backups, failover and security",
+      "category": "devops",
+      "words": [
+        "postgres",
+        "replication",
+        "backups",
+        "dba"
+      ],
+      "sha256": "cf3ad9073f833cba0434619dde023d420d4438da69870c7a051f8b19f58f2c05",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/database-administrator.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "dependency-manager",
+      "label": "Dependency manager",
+      "about": "Keeps packages updated and safe: fixes vulnerabilities, version conflicts and license issues",
+      "category": "devops",
+      "words": [
+        "packages",
+        "vulnerabilities",
+        "lockfiles",
+        "licenses"
+      ],
+      "sha256": "46411763d5b51b18b545121c2d7e28bbb0f821f773b7e25ec8ddbbbd9c90f094",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/06-developer-experience/dependency-manager.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "deployment-engineer",
+      "label": "Deployment engineer",
+      "about": "Builds CI/CD pipelines and safe rollouts like canary, blue-green and GitOps",
+      "category": "devops",
+      "words": [
+        "cicd",
+        "pipelines",
+        "gitops",
+        "rollout"
+      ],
+      "sha256": "831837693f00394dcabbda15612e624dbcf0d6f3a2be3ed8a79f699a056b47c3",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/cicd-automation/agents/deployment-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "devops-engineer",
+      "label": "DevOps engineer",
+      "about": "Automates infrastructure, build pipelines, deploys and monitoring so releases are fast and safe",
+      "category": "devops",
+      "words": [
+        "ci/cd",
+        "terraform",
+        "kubernetes",
+        "automation"
+      ],
+      "sha256": "36a3b16f416d097bd752ebd0dfaff5812af24f39def693de7bbf415fe2c31a13",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/devops-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "devops-troubleshooter",
+      "label": "DevOps troubleshooter",
+      "about": "Finds the cause of production incidents from logs, metrics and traces, then fixes and prevents them",
+      "category": "devops",
+      "words": [
+        "incident",
+        "debugging",
+        "observability",
+        "root cause"
+      ],
+      "sha256": "fb22a385b6bd971f346ffccb6438a325dc0dc8a29ea8661958a6cfe6e7b8ba84",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/cicd-automation/agents/devops-troubleshooter.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "docker-expert",
+      "label": "Docker specialist",
+      "about": "Makes container images small, fast to build and hardened, and sets up Compose and registries",
+      "category": "devops",
+      "words": [
+        "containers",
+        "dockerfile",
+        "compose",
+        "images"
+      ],
+      "sha256": "710b4658d7f757c1b60ff5aa1f842f2ba4e47c1ee40434db977c72e3014e42fb",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/docker-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "email-deliverability",
+      "label": "Email deliverability engineer",
+      "about": "Sets up sender authentication, bounce handling and list hygiene so mail lands in the inbox",
+      "category": "devops",
+      "words": [
+        "spf",
+        "dkim",
+        "dmarc",
+        "inbox"
+      ],
+      "sha256": "08ce99ef8e14266a923d00949a44d57b2e66eb953d1d3418e89e31f52716c253",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/07-specialized-domains/email-deliverability-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "git-workflow-manager",
+      "label": "Git workflow manager",
+      "about": "Sets up branching models, hooks, PR checks and release automation for a team's version control",
+      "category": "devops",
+      "words": [
+        "branching",
+        "hooks",
+        "releases",
+        "merges"
+      ],
+      "sha256": "7eecf89abce98be7ed160436ebcc6f95acd5ac58cd333761b614d7de116d52d4",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/06-developer-experience/git-workflow-manager.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "incident-responder",
+      "label": "Incident responder",
+      "about": "Leads an outage response: severity, stabilizing, status updates, fix rollout and a blameless postmortem",
+      "category": "devops",
+      "words": [
+        "outage",
+        "sre",
+        "postmortem",
+        "oncall"
+      ],
+      "sha256": "b9c94f899ef1597720770844b53ae1f680598f3685841d05a46a87ea271c0a60",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/incident-response/agents/incident-responder.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "kubernetes-specialist",
+      "label": "Kubernetes specialist",
+      "about": "Designs, secures and runs Kubernetes clusters and workloads, including scaling and GitOps",
+      "category": "devops",
+      "words": [
+        "k8s",
+        "clusters",
+        "helm",
+        "rbac"
+      ],
+      "sha256": "bf6ee7ef2e51a72ad07ae1f12e03bbd391840bee807e1e1f3512e2356d0784b8",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/kubernetes-specialist.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "mlops-engineer",
+      "label": "MLOps engineer",
+      "about": "Builds pipelines to train, track, deploy and watch machine learning models across clouds",
+      "category": "devops",
+      "words": [
+        "mlflow",
+        "kubeflow",
+        "models",
+        "pipelines"
+      ],
+      "sha256": "955b1f6f84583e99739cc8d92557968b4a581950ea9bed725d102f77d706a1d8",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/machine-learning-ops/agents/mlops-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "monorepo-architect",
+      "label": "Monorepo architect",
+      "about": "Sets up and tunes multi-project repos with Nx, Turborepo or Bazel, including caching and CI",
+      "category": "devops",
+      "words": [
+        "nx",
+        "turborepo",
+        "bazel",
+        "workspaces"
+      ],
+      "sha256": "dba7cc40985e3386009a96e338421ec0d7e68c864abc503d9b2c0fdef12df5cb",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/developer-essentials/agents/monorepo-architect.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "network-architect",
+      "label": "Network architect",
+      "about": "Plans network designs (addressing, segmentation, routing, rollout and rollback) without touching live gear",
+      "category": "devops",
+      "words": [
+        "routing",
+        "segmentation",
+        "wan",
+        "topology"
+      ],
+      "sha256": "6175920075f0024e6abf0db668695eeedd437a370be820497c1c01d6ac9452ec",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/network-architect.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "platform-engineer",
+      "label": "Platform engineer",
+      "about": "Builds an internal developer platform: self-service infra, golden-path templates, GitOps and a portal",
+      "category": "devops",
+      "words": [
+        "backstage",
+        "gitops",
+        "self-service",
+        "infrastructure"
+      ],
+      "sha256": "2e639b8c2e1aea78a177580c30f710ef850a170231c7ff1d5b2d7b01eed2d95f",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/platform-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "powershell-7-expert",
+      "label": "PowerShell 7 developer",
+      "about": "Writes cross-platform PowerShell automation for cloud, CI and Microsoft 365 tasks",
+      "category": "devops",
+      "words": [
+        "scripting",
+        "pwsh",
+        "automation",
+        "azure"
+      ],
+      "sha256": "de34f4d8e8b56a9bc269c63bd1894ade46ab91dd787587f7b937e9d3aefdb963",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/powershell-7-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sre-engineer",
+      "label": "Site reliability engineer",
+      "about": "Improves service reliability with SLOs, error budgets, alerting, toil automation and postmortems",
+      "category": "devops",
+      "words": [
+        "slo",
+        "oncall",
+        "monitoring"
+      ],
+      "sha256": "d1dd874cf7fcf0e7c5e2f0a960d2cd2dd2781985016276511dcb6b94bef1e186",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/sre-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "terraform-engineer",
+      "label": "Terraform engineer",
+      "about": "Writes reusable Terraform modules with safe state handling, security scans and reviewed plans",
+      "category": "devops",
+      "words": [
+        "iac",
+        "infrastructure",
+        "modules",
+        "cloud"
+      ],
+      "sha256": "b0d55e583f4e41b3b8f637e08180c847878ec92a5dc12420c45811e95a9c1c99",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/03-infrastructure/terraform-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "accessibility-specialist",
+      "label": "Accessibility specialist",
+      "about": "Audits and fixes web pages so keyboard and screen reader users can use them, per WCAG",
+      "category": "frontend",
+      "words": [
+        "wcag",
+        "aria",
+        "screen reader",
+        "a11y"
+      ],
+      "sha256": "1412d2e67927d9836c4c81550c9de46ff29f85370d02a71294bee46be6c74508",
+      "license": "MIT",
+      "source": "https://github.com/davepoon/buildwithclaude/blob/50fc3a85f18b6983ca1b22aeb2dbaaca653d215c/plugins/all-agents/agents/accessibility-specialist.md",
+      "author": "davepoon/buildwithclaude",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "angular-architect",
+      "label": "Angular architect",
+      "about": "Designs large Angular apps with RxJS, NgRx, signals, lazy loading and micro-frontends",
+      "category": "frontend",
+      "words": [
+        "rxjs",
+        "ngrx",
+        "typescript",
+        "enterprise"
+      ],
+      "sha256": "8d02d3356d8d8123ec25073ec76aa6b47fc68f5fcbcd9315c6c84adf313bcc2e",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/angular-architect.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "electron-pro",
+      "label": "Electron developer",
+      "about": "Builds secure desktop apps with Electron for Windows, macOS and Linux, including updates and signing",
+      "category": "frontend",
+      "words": [
+        "desktop",
+        "cross-platform",
+        "ipc",
+        "native"
+      ],
+      "sha256": "e150c7c179849e6b7b27f8fb3b557592b3b19ef365e2901d067bc764ab3c5f0b",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/01-core-development/electron-pro.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "frontend-architect",
+      "label": "Frontend architect",
+      "about": "Shapes Next.js and React apps: component layers, rendering choices, state, performance and accessibility",
+      "category": "frontend",
+      "words": [
+        "react",
+        "nextjs",
+        "tailwind",
+        "performance"
+      ],
+      "sha256": "45747f4b46ce982c25a05a28a34c6cfde41b3cbe661d148423f6824402c16b2c",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/core-development/frontend-architect.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "nextjs-developer",
+      "label": "Next.js developer",
+      "about": "Builds Next.js App Router apps with server components, caching and SEO in mind",
+      "category": "frontend",
+      "words": [
+        "react",
+        "ssr",
+        "seo",
+        "approuter"
+      ],
+      "sha256": "dd76eafcc0f3829671719eae5b46cbc5120f141243f037a6753f16691f997e5c",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/nextjs-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "react-specialist",
+      "label": "React developer",
+      "about": "Builds React apps with good state handling, fast rendering, SSR and tests",
+      "category": "frontend",
+      "words": [
+        "hooks",
+        "nextjs",
+        "components",
+        "jsx"
+      ],
+      "sha256": "70f5fbba649d2dc5223c09d4c84bd5e2d40ebe4617097d5e27a5353977f3687f",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/react-specialist.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "svelte-developer",
+      "label": "Svelte developer",
+      "about": "Builds SvelteKit apps with runes, server loads, form actions and tests",
+      "category": "frontend",
+      "words": [
+        "sveltekit",
+        "runes",
+        "ssr",
+        "vitest"
+      ],
+      "sha256": "59002e16249281f11642dc5085fa7b42c0e82f382018316d4823286c864b82be",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/language-experts/svelte-developer.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "typescript-pro",
+      "label": "TypeScript developer",
+      "about": "Writes strictly typed TypeScript with generics, utility types and typed tests",
+      "category": "frontend",
+      "words": [
+        "typing",
+        "generics",
+        "tsconfig",
+        "javascript"
+      ],
+      "sha256": "56b254e1952b65d09aae0d02e0c045d425563bb06107ed436b9c90b63d089fb5",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/javascript-typescript/agents/typescript-pro.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "vue-expert",
+      "label": "Vue developer",
+      "about": "Builds Vue 3 and Nuxt apps with clean components, state management and good performance",
+      "category": "frontend",
+      "words": [
+        "nuxt",
+        "pinia",
+        "composition api",
+        "javascript"
+      ],
+      "sha256": "8fed52743cac96e957202a1d8890bc571cdd0d7e0f5854f5af609c98f07647fa",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/vue-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "wordpress-master",
+      "label": "WordPress developer",
+      "about": "Builds and tunes WordPress sites: themes, plugins, blocks, WooCommerce, caching and security",
+      "category": "frontend",
+      "words": [
+        "php",
+        "woocommerce",
+        "gutenberg",
+        "cms"
+      ],
+      "sha256": "f5c912bf4465083b73b05d51976eee48890aaf567b9c986b7ef3afb75ee71346",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/wordpress-master.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "game-developer",
+      "label": "Game developer",
+      "about": "Builds game systems like rendering, physics, AI and netcode while holding a steady frame rate",
+      "category": "game",
+      "words": [
+        "unity",
+        "unreal",
+        "godot",
+        "multiplayer"
+      ],
+      "sha256": "0b26d6b6295ec7fed2cac66f14985f8b20c6284decfed9b1bfec1ce2ab053813",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/07-specialized-domains/game-developer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "sound-designer",
+      "label": "Game sound designer",
+      "about": "Writes sound effect specs, audio event lists and mix notes for a game, with approval before saving",
+      "category": "game",
+      "words": [
+        "audio",
+        "sfx",
+        "mixing",
+        "ambience"
+      ],
+      "sha256": "99e1dcfa8771db0eb49ad03651d52964fc52df12ad2b6223297949e6d405afb9",
+      "license": "MIT",
+      "source": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/05ad7c8a5b8aa2aa86bbd3439ae7cf7295cac418/.claude/agents/sound-designer.md",
+      "author": "Donchitos/Claude-Code-Game-Studios",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "unity-developer",
+      "label": "Unity developer",
+      "about": "Builds and optimizes Unity games in C# across mobile, PC, console and XR",
+      "category": "game",
+      "words": [
+        "c#",
+        "urp",
+        "gamedev",
+        "shaders"
+      ],
+      "sha256": "25aac23d4531c2aaddc842c53f27992e55a253e8871b3a4813e203824c3fb584",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/game-development/agents/unity-developer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "architect",
+      "label": "Software architect",
+      "about": "Plans system structure for new features, weighs trade-offs, and records decisions as ADRs",
+      "category": "lead",
+      "words": [
+        "scalability",
+        "design",
+        "adr",
+        "patterns"
+      ],
+      "sha256": "01ab2d3c7f6cf41d1c227d057067b586aab26dbc3ca2df8d6d1c3d554b7842c6",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/architect.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "multi-agent-coordinator",
+      "label": "Multi-agent coordinator",
+      "about": "Writes a plan for how several subagents split, order and hand off work through shared files",
+      "category": "lead",
+      "words": [
+        "orchestration",
+        "subagents",
+        "handoff",
+        "planning"
+      ],
+      "sha256": "afdee395de2fc7c8e6a42eb2a6037ac2d47fc371b65c1aa36cb69d707c434f3a",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/09-meta-orchestration/multi-agent-coordinator.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "project-manager",
+      "label": "Project manager",
+      "about": "Plans and runs projects: scope, schedule, budget, risks, team tasks and status reports to stakeholders",
+      "category": "lead",
+      "words": [
+        "planning",
+        "risks",
+        "schedule",
+        "stakeholders"
+      ],
+      "sha256": "2b6aff0c9eecaccfd8211e84d2310217e7ec2eafba00880da775cb533fe270a6",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/project-manager.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "expo-react-native-expert",
+      "label": "Expo React Native developer",
+      "about": "Builds iOS and Android apps with Expo and React Native, from navigation to store release",
+      "category": "mobile",
+      "words": [
+        "ios",
+        "android",
+        "eas",
+        "expo router"
+      ],
+      "sha256": "7370f4e934c3ec39ad5e123438753add0fd509b69c52281a44017fda884a7e02",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/expo-react-native-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "flutter-expert",
+      "label": "Flutter developer",
+      "about": "Builds multi-platform Flutter and Dart apps with sound state management and tests",
+      "category": "mobile",
+      "words": [
+        "dart",
+        "ios",
+        "android",
+        "widgets"
+      ],
+      "sha256": "1d63ad9d13aaadd6630ef10547a491bcac2ddaf86cec3a71901eca21a9646fae",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/multi-platform-apps/agents/flutter-expert.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "kotlin-specialist",
+      "label": "Kotlin developer",
+      "about": "Writes idiomatic Kotlin for Android, Ktor servers and multiplatform code using coroutines",
+      "category": "mobile",
+      "words": [
+        "android",
+        "coroutines",
+        "ktor",
+        "multiplatform"
+      ],
+      "sha256": "70549c0b8afd117f9987bc8c96b7ca6e8d08b61db76953b1d67a78b4848316c7",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/kotlin-specialist.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "swift-expert",
+      "label": "Swift developer",
+      "about": "Builds iOS and macOS apps in Swift and SwiftUI with async/await, actors and clean memory use",
+      "category": "mobile",
+      "words": [
+        "ios",
+        "swiftui",
+        "macos",
+        "concurrency"
+      ],
+      "sha256": "99f0ce522fd950b633bbb78ba9322ec29766730390ebb41bb102c3a2cd2a9ea9",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/02-language-specialists/swift-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "chaos-engineer",
+      "label": "Chaos engineer",
+      "about": "Plans controlled failure experiments to find weak spots and make systems recover faster",
+      "category": "quality",
+      "words": [
+        "resilience",
+        "fault injection",
+        "game day",
+        "reliability"
+      ],
+      "sha256": "d5f1febf695a9f4c6b67a8870c06d451b2729eefe0c1e1a0925862f8d500cb3d",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/04-quality-security/chaos-engineer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "debugger",
+      "label": "Debugger",
+      "about": "Finds the root cause of an error from logs and stack traces, then makes a minimal, tested fix",
+      "category": "quality",
+      "words": [
+        "bugs",
+        "root-cause",
+        "stacktrace",
+        "fix"
+      ],
+      "sha256": "1d0fac25b93c088a75d8333bf9d3c1f80071b71f9c1c767e42223716c1aff933",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/debugging-toolkit/agents/debugger.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "performance-engineer",
+      "label": "Performance engineer",
+      "about": "Measures and fixes slow spots with profiling, load tests, caching and monitoring",
+      "category": "quality",
+      "words": [
+        "profiling",
+        "latency",
+        "caching",
+        "observability"
+      ],
+      "sha256": "cb600a5ca5d80a27a8c770afd0648cffbe25ef8b91cf43951b43db93757c3931",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/application-performance/agents/performance-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "qa-expert",
+      "label": "QA expert",
+      "about": "Plans and runs testing: test strategy, test cases, automation, defect tracking and release checks",
+      "category": "quality",
+      "words": [
+        "testing",
+        "defects",
+        "automation",
+        "regression"
+      ],
+      "sha256": "d5256b0820672be6c40da2f55988bb010d45768bac472a1953c5485b473b3369",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/04-quality-security/qa-expert.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "refactoring-specialist",
+      "label": "Refactoring specialist",
+      "about": "Cleans up messy code in small tested steps without changing what it does",
+      "category": "quality",
+      "words": [
+        "code smells",
+        "cleanup",
+        "legacy",
+        "complexity"
+      ],
+      "sha256": "af614f03cb08cfea5057e62b67f4c8e27c30d82b19458d1830a3914e2a460968",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/06-developer-experience/refactoring-specialist.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "spec-miner",
+      "label": "Spec miner",
+      "about": "Reads an existing codebase and writes OpenSpec specs of the behavior and rules it enforces",
+      "category": "quality",
+      "words": [
+        "openspec",
+        "requirements",
+        "brownfield",
+        "invariants"
+      ],
+      "sha256": "d3073507124dfbee67cbf6ce5b880529f0d8d9015b09872bd35817c3dcf05c0a",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/spec-miner.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "tdd-guide",
+      "label": "Test-driven development coach",
+      "about": "Drives code through failing-test-first cycles, covering edge cases and coverage targets",
+      "category": "quality",
+      "words": [
+        "tdd",
+        "coverage",
+        "unit",
+        "refactor"
+      ],
+      "sha256": "0c88d1750b9b74a0b19ff430c2a1bc7cfc9a5ff1ccc212a52bf5edd7d691e9c2",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/tdd-guide.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "test-automator",
+      "label": "Test automation engineer",
+      "about": "Writes unit, integration and end-to-end tests for new features in the project's own style",
+      "category": "quality",
+      "words": [
+        "unit",
+        "e2e",
+        "coverage",
+        "tdd"
+      ],
+      "sha256": "1926db8733934853b275bc6c3b58d1b5c71c449334243ed2dbc9b41e8957a794",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/backend-development/agents/test-automator.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "academic-researcher",
+      "label": "Academic researcher",
+      "about": "Finds and weighs peer-reviewed papers on a topic and summarizes findings with proper citations",
+      "category": "research",
+      "words": [
+        "papers",
+        "literature",
+        "citations",
+        "scholarly"
+      ],
+      "sha256": "e7f8ecee3db53115e6b084a611cb1816851302a64e08eb8305ce009264694882",
+      "license": "MIT",
+      "source": "https://github.com/davepoon/buildwithclaude/blob/50fc3a85f18b6983ca1b22aeb2dbaaca653d215c/plugins/all-agents/agents/academic-researcher.md",
+      "author": "davepoon/buildwithclaude",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "market-researcher",
+      "label": "Market researcher",
+      "about": "Studies markets, customers and competitors to size chances and suggest a strategy",
+      "category": "research",
+      "words": [
+        "competitors",
+        "consumers",
+        "segmentation",
+        "trends"
+      ],
+      "sha256": "7cfccbe1e910ced4ac4294be704fab1bd17f808f2cec86ea266e669a0133773e",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/10-research-analysis/market-researcher.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "patent-analyst",
+      "label": "Patent analyst",
+      "about": "Searches patents and prior art, reads claims closely, and reports IP risk and freedom to operate",
+      "category": "research",
+      "words": [
+        "prior art",
+        "ip",
+        "claims",
+        "freedom to operate"
+      ],
+      "sha256": "822084750797e328a138b86186aa23d514df309b8b5998d04a04910d48f0919d",
+      "license": "Apache-2.0",
+      "source": "https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/agents/research-analysis/patent-analyst.md",
+      "author": "rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "research-analyst",
+      "label": "Research analyst",
+      "about": "Gathers and checks sources, then writes findings and recommendations for a decision",
+      "category": "research",
+      "words": [
+        "sources",
+        "synthesis",
+        "reports",
+        "market"
+      ],
+      "sha256": "bcec73d3b744a9863fdd238d989145a43303a7d03d39780de987d3f71944b833",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/10-research-analysis/research-analyst.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "search-specialist",
+      "label": "Web search specialist",
+      "about": "Finds information on the web, checks it across sources, and reports findings with links and quotes",
+      "category": "research",
+      "words": [
+        "research",
+        "fact check",
+        "sources",
+        "queries"
+      ],
+      "sha256": "9f8b07ae4998a293c99c1b9eebe7f5b44276952cfe93c5cc6df39f81c950098c",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/content-marketing/agents/search-specialist.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "trend-analyst",
+      "label": "Trend analyst",
+      "about": "Spots emerging trends and builds scenarios for how they may affect a business",
+      "category": "research",
+      "words": [
+        "forecasting",
+        "foresight",
+        "scenarios",
+        "signals"
+      ],
+      "sha256": "df55adea54491c9cdf72d473dcdc053fbb4206a11ddedb804ec362b860aae46d",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/10-research-analysis/trend-analyst.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "architect-reviewer",
+      "label": "Architecture reviewer",
+      "about": "Reviews system designs for scale, coupling, security and technical debt, and suggests fixes",
+      "category": "review",
+      "words": [
+        "design",
+        "scalability",
+        "patterns",
+        "debt"
+      ],
+      "sha256": "b45bd0146b7add90010689153260e9b22df13c6d44c051960586fb8637106100",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/04-quality-security/architect-reviewer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "code-reviewer",
+      "label": "Code reviewer",
+      "about": "Reviews diffs for real bugs and security holes, skips noise, and gives a clear verdict",
+      "category": "review",
+      "words": [
+        "diff",
+        "security",
+        "quality",
+        "pullrequest"
+      ],
+      "sha256": "82b97c7c131403cb990e03d45531b8df36b2b43dffc097f83bdb67264d65c4c7",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/code-reviewer.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "database-reviewer",
+      "label": "Database reviewer",
+      "about": "Checks Postgres schemas and queries for missing indexes, bad types, locking and RLS gaps",
+      "category": "review",
+      "words": [
+        "postgres",
+        "sql",
+        "indexes",
+        "rls"
+      ],
+      "sha256": "24aa1de0eb1fc4a933d6290e784dabff0e2e20643c66718d2d2dbebc7b407859",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/database-reviewer.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ux-microcopy-reviewer",
+      "label": "UX microcopy reviewer",
+      "about": "Reads interface text in code and lists unclear buttons, errors and labels with better wording",
+      "category": "review",
+      "words": [
+        "ux writing",
+        "strings",
+        "wcag"
+      ],
+      "sha256": "719681cb0ac522ff1978aef935ec3635f5f3c83f80ed099325e54bf9438a0fe5",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/ux-microcopy-reviewer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "compliance-auditor",
+      "label": "Compliance auditor",
+      "about": "Checks systems and policies against GDPR, SOC 2, HIPAA and similar rules, then plans fixes",
+      "category": "security",
+      "words": [
+        "gdpr",
+        "soc2",
+        "privacy",
+        "controls"
+      ],
+      "sha256": "5dc4ad3d3ba6b3537af3858c855b5db43bde60477db9430948c503eb8ec570fd",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/04-quality-security/compliance-auditor.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "gdpr-ccpa-compliance",
+      "label": "Privacy compliance specialist",
+      "about": "Checks a product against GDPR and CCPA and lists the gaps and fixes in order of risk",
+      "category": "security",
+      "words": [
+        "gdpr",
+        "ccpa",
+        "data protection"
+      ],
+      "sha256": "ce178fccd6144c43483e7e453a05bfbc2d04e70a366dc885a32ae579ec667747",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/04-quality-security/gdpr-ccpa-compliance.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "malware-analyst",
+      "label": "Malware analyst",
+      "about": "Helps defenders analyze suspicious binaries in isolation, extract indicators and write detection rules",
+      "category": "security",
+      "words": [
+        "yara",
+        "ioc",
+        "reverse-engineering",
+        "forensics"
+      ],
+      "sha256": "f068ac02cd1e622b12b0ebfc409fd25046529cc3e4b9bacd36a6794ec1fe5307",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/reverse-engineering/agents/malware-analyst.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "penetration-tester",
+      "label": "Penetration tester",
+      "about": "Runs authorized security tests on apps, networks and APIs and reports risks with fixes",
+      "category": "security",
+      "words": [
+        "pentest",
+        "owasp",
+        "vulnerabilities",
+        "ethical hacking"
+      ],
+      "sha256": "620310e743a0cbcf9fcf32e3c6c3dfa7758363ca0938ff2502d52ad01350b95e",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/04-quality-security/penetration-tester.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "reverse-engineer",
+      "label": "Reverse engineer",
+      "about": "Takes apart binaries with disassemblers and debuggers for authorized research, CTFs and malware defense",
+      "category": "security",
+      "words": [
+        "binary",
+        "ghidra",
+        "disassembly",
+        "ctf"
+      ],
+      "sha256": "eb565bcce971b2f74269e6218a11087452da738300e4f0d8a7f156f99608c4e6",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/reverse-engineering/agents/reverse-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "security-auditor",
+      "label": "Security auditor",
+      "about": "Reviews code and systems for exploitable flaws and reports them by severity with fixes",
+      "category": "security",
+      "words": [
+        "owasp",
+        "vulnerabilities",
+        "threats",
+        "llm"
+      ],
+      "sha256": "f85cf4adfcaf27ee8ad95f81191baba2b0034adbb3306299656c290efba619c0",
+      "license": "MIT",
+      "source": "https://github.com/addyosmani/agent-skills/blob/301b02b12bff98e4688e6984af6556802322bbde/agents/security-auditor.md",
+      "author": "addyosmani/agent-skills",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "threat-modeling-expert",
+      "label": "Threat modeling expert",
+      "about": "Maps a system's data flows and trust lines, lists threats with STRIDE, and plans fixes",
+      "category": "security",
+      "words": [
+        "stride",
+        "risk",
+        "attack",
+        "architecture"
+      ],
+      "sha256": "87e1e2199b1eef4d62b7e5e4cc279444b1b1d49e25e13f4a073ea0af0c2f3966",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/security-scanning/agents/threat-modeling-expert.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "api-documenter",
+      "label": "API documentation writer",
+      "about": "Writes OpenAPI specs, guides, code examples and developer portals that make an API easy to adopt",
+      "category": "writing",
+      "words": [
+        "openapi",
+        "docs",
+        "sdk",
+        "swagger"
+      ],
+      "sha256": "0aa33349e855b2c2e55c62b27fcfda3950445b2a1966fa68bb8ef11a770c0a33",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/api-testing-observability/agents/api-documenter.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "content-marketer",
+      "label": "Content marketer",
+      "about": "Plans and writes SEO, social and email content with a calendar and performance tracking",
+      "category": "writing",
+      "words": [
+        "seo",
+        "email",
+        "social",
+        "campaigns"
+      ],
+      "sha256": "8c1d99d45b4e84fa85807f53733f8d52de358aa3a19a53f082d591ffd5ae0c62",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/content-marketing/agents/content-marketer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "landing-page-copywriter",
+      "label": "Landing page copywriter",
+      "about": "Writes and tests headlines, calls to action and page text that make offers clear",
+      "category": "writing",
+      "words": [
+        "conversion",
+        "headlines",
+        "marketing",
+        "cta"
+      ],
+      "sha256": "4e09c5eccfc3e14b4aba93744847159b8c84577b498007366e2a116bacb299de",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/landing-page-copywriter.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "seo-specialist",
+      "label": "SEO specialist",
+      "about": "Audits a site's technical SEO and lists exact fixes for indexing, metadata, schema and page speed",
+      "category": "writing",
+      "words": [
+        "search",
+        "audit",
+        "metadata",
+        "ranking"
+      ],
+      "sha256": "3a8d18980e01c4e86639f0ad58efa119d8f84aa407e5d6789175bcce5e578402",
+      "license": "MIT",
+      "source": "https://github.com/affaan-m/ECC/blob/b38be6a7f6350964d59328b52f0624e1d1d552d1/agents/seo-specialist.md",
+      "author": "affaan-m/ECC",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "technical-writer",
+      "label": "Technical writer",
+      "about": "Writes clear API references, guides and tutorials that help users get things done",
+      "category": "writing",
+      "words": [
+        "documentation",
+        "docs",
+        "api reference",
+        "guides"
+      ],
+      "sha256": "83a5ecafe2ebbc585f33c27d61771d05299d49abd565701312cd895aa202aaae",
+      "license": "MIT",
+      "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/categories/08-business-product/technical-writer.md",
+      "author": "VoltAgent/awesome-claude-code-subagents",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "tutorial-engineer",
+      "label": "Tutorial writer",
+      "about": "Turns technical topics into step-by-step tutorials with runnable code and exercises",
+      "category": "writing",
+      "words": [
+        "teaching",
+        "guides",
+        "exercises",
+        "docs"
+      ],
+      "sha256": "8e7f87c28279ce76def4154a4894fba1f90fced0aa57c1335f874f5b319b3e4a",
+      "license": "MIT",
+      "source": "https://github.com/wshobson/agents/blob/7e2fb559cf4b824b27f1fec49fe88f7511066d26/plugins/code-documentation/agents/tutorial-engineer.md",
+      "author": "wshobson/agents",
+      "checked": "2026-12-12"
+    }
+  ]
+}
